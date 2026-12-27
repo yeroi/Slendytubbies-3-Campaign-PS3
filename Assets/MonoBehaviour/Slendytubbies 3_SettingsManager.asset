@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59279c48b5ae01db9b79e914f2a4fc86, type: 3}
+  m_Name: Slendytubbies 3_SettingsManager
+  m_EditorClassIdentifier:
+  saveFileName: Slendytubbies 3
+  saveTimeDisplay: 0
+  takeSaveScreenshots: 0
+  actionListOnStart: {fileID: 0}
+  blackOutWhenSkipping: 0
+  playerSwitching: 0
+  player: {fileID: 114371269983907169, guid: 592bf2f2656711b4cbf23091edc71a7d, type: 2}
+  players:
+  - playerOb: {fileID: 114605483363786634, guid: ed3db5df945eb4046a2438a7d2a3b129, type: 2}
+    ID: 0
+    isDefault: 0
+  - playerOb: {fileID: 114985158942570476, guid: 319d79bc9ac91ad49b25c4004b250a6a, type: 2}
+    ID: 1
+    isDefault: 1
+  shareInventory: 0
+  movementMethod: 1
+  inputMethod: 0
+  interactionMethod: 0
+  cancelInteractions: 0
+  seeInteractions: 0
+  selectInteractions: 2
+  cycleInventoryCursors: 1
+  autoCycleWhenInteract: 0
+  hideLockedCursor: 0
+  lockCursorOnStart: 0
+  disableFreeAimWhenDragging: 0
+  inventoryDragDrop: 0
+  inventoryDropLook: 0
+  useOuya: 0
+  inventoryInteractions: 1
+  inventoryActiveEffect: 1
+  activeWhenHover: 0
+  inventoryDisableLeft: 1
+  inventoryPulseSpeed: 1
+  activeWhenUnhandled: 1
+  canReorderItems: 0
+  hideSelectedFromMenu: 0
+  rightClickInventory: 0
+  reverseInventoryCombinations: 0
+  canMoveWhenActive: 1
+  clickPrefab: {fileID: 0}
+  directMovementType: 0
+  limitDirectMovement: 0
+  destinationAccuracy: 0.9
+  walkableClickRange: 0.5
+  dragAffects: 0
+  verticalReductionFactor: 0.7
+  doubleClickMovement: 0
+  jumpSpeed: 5
+  singleTapStraight: 0
+  freeAimTouchSpeed: 0.01
+  dragWalkThreshold: 5
+  dragRunThreshold: 20
+  drawDragLine: 0
+  dragLineWidth: 3
+  dragLineColor: {r: 1, g: 1, b: 1, a: 1}
+  offsetTouchCursor: 0
+  doubleTapHotspots: 1
+  forceAspectRatio: 0
+  wantedAspectRatio: 2
+  landscapeModeOnly: 0
+  cameraPerspective: 2
+  movingTurning: 3
+  hotspotDetection: 0
+  hotspotsInVicinity: 1
+  hotspotIconDisplay: 0
+  hotspotIcon: 1
+  hotspotIconTexture: {fileID: 2800000, guid: ea1b43cd94ff69c49a273e8ecc163737, type: 3}
+  hotspotIconSize: 0.4
+  playerFacesHotspots: 0
+  navMeshRaycastLength: 100
+  hotspotRaycastLength: 100
+  moveableRaycastLength: 30
+  hotspotLayer: Default
+  navMeshLayer: NavMesh
+  backgroundImageLayer: BackgroundImage
+  deactivatedLayer: Ignore Raycast
+  useLoadingScreen: 0
+  loadingSceneIs: 0
+  loadingSceneName:
+  loadingScene: 0

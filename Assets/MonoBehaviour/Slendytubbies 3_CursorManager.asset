@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08bf163ec69e08fd86a053d34ec59959, type: 3}
+  m_Name: Slendytubbies 3_CursorManager
+  m_EditorClassIdentifier:
+  cursorRendering: 0
+  cursorDisplay: 0
+  allowMainCursor: 1
+  addHotspotPrefix: 0
+  allowInteractionCursor: 1
+  allowInteractionCursorForInventory: 0
+  cycleCursors: 0
+  leftClickExamine: 0
+  onlyWalkWhenOverNavMesh: 0
+  inventoryCursorSize: 0.06
+  waitIcon:
+    texture: {fileID: 0}
+    isAnimated: 0
+    numFrames: 1
+    numRows: 1
+    numCols: 1
+    size: 0.04
+    animSpeed: 4
+    endAnimOnLastFrame: 0
+    clickOffset: {x: 0, y: 0}
+  pointerIcon:
+    texture: {fileID: 2800000, guid: 049fe10e6582e0c45abc5b03f6b4a96e, type: 3}
+    isAnimated: 0
+    numFrames: 1
+    numRows: 1
+    numCols: 1
+    size: 0.015
+    animSpeed: 4
+    endAnimOnLastFrame: 0
+    clickOffset: {x: 0, y: 0}
+  walkIcon:
+    texture: {fileID: 0}
+    isAnimated: 0
+    numFrames: 1
+    numRows: 1
+    numCols: 1
+    size: 0.04
+    animSpeed: 4
+    endAnimOnLastFrame: 0
+    clickOffset: {x: 0, y: 0}
+  mouseOverIcon:
+    texture: {fileID: 2800000, guid: c1e7e79d24196464aa0d3ab39238c261, type: 3}
+    isAnimated: 0
+    numFrames: 1
+    numRows: 1
+    numCols: 1
+    size: 0.04
+    animSpeed: 4
+    endAnimOnLastFrame: 0
+    clickOffset: {x: 0, y: 0}
+  inventoryHandling: 0
+  hotspotPrefix1:
+    label: Use
+    lineID: 742
+  hotspotPrefix2:
+    label: on
+    lineID: 743
+  cursorIcons:
+  - texture: {fileID: 2800000, guid: b1249ac515342f4479c2dda29f97b84f, type: 3}
+    isAnimated: 0
+    numFrames: 1
+    numRows: 1
+    numCols: 1
+    size: 0.04
+    animSpeed: 4
+    endAnimOnLastFrame: 0
+    clickOffset: {x: 0, y: 0}
+    label: Use
+    lineID: 744
+    id: 0
+  - texture: {fileID: 2800000, guid: 94d878c2cd530074cb23f01fee57c750, type: 3}
+    isAnimated: 0
+    numFrames: 1
+    numRows: 1
+    numCols: 1
+    size: 0.04
+    animSpeed: 4
+    endAnimOnLastFrame: 0
+    clickOffset: {x: 0, y: 0}
+    label: Talk to
+    lineID: 745
+    id: 1
+  - texture: {fileID: 2800000, guid: c1e7e79d24196464aa0d3ab39238c261, type: 3}
+    isAnimated: 0
+    numFrames: 1
+    numRows: 1
+    numCols: 1
+    size: 0.04
+    animSpeed: 4
+    endAnimOnLastFrame: 0
+    clickOffset: {x: 0, y: 0}
+    label: Look at
+    lineID: 746
+    id: 2
+  unhandledCursorInteractions:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  lookUseCursorAction: 0
+  lookCursor_ID: 0
+  lookCursor_int: 0

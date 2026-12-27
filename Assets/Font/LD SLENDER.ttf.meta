@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 4657fb82001bd5e44a42c3c94c746df4
+timeCreated: 1682941000
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  name:
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: KG Lego House
+  fontNames:
+  - KG Lego House
+  - LD_Slender
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: c3a4f4b32507f7742973df212e70dd1d, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

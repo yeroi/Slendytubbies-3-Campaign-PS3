@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 965ba12d8e2cd373a6e8335b2ea21ae4, type: 3}
+  m_Name: References
+  m_EditorClassIdentifier:
+  actionsManager: {fileID: 11400000, guid: fc65c60cfaaf7cd44bc4524a907c45ca, type: 2}
+  sceneManager: {fileID: 11400000, guid: 2b1c3952ed6ed784d9018353a2cfd64b, type: 2}
+  settingsManager: {fileID: 11400000, guid: 34b1ff0d043b8104c9a2487e9aa9d54c, type: 2}
+  inventoryManager: {fileID: 11400000, guid: 2924655ffa34d5d4588be34ddfae5cb9, type: 2}
+  variablesManager: {fileID: 11400000, guid: 6a6ff0e7387e64343af977e018703385, type: 2}
+  speechManager: {fileID: 11400000, guid: 57550fc07bbb582479d447dd52136c7b, type: 2}
+  cursorManager: {fileID: 11400000, guid: 087f5dc7e8df5db49870feee1ef59f50, type: 2}
+  menuManager: {fileID: 11400000, guid: ef52f73738eafaa499c0b761a704f35d, type: 2}

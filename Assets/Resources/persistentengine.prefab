@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1826287729173264}
+  m_IsPrefabParent: 1
+--- !u!1 &1826287729173264
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4524645762656864}
+  - 114: {fileID: 114114227903209185}
+  - 114: {fileID: 114653317315616642}
+  - 114: {fileID: 114282976648681259}
+  - 114: {fileID: 114647936005814119}
+  - 114: {fileID: 114720842914380107}
+  - 114: {fileID: 114784631993793734}
+  - 114: {fileID: 114882492236070801}
+  - 114: {fileID: 114452233320413414}
+  m_Layer: 2
+  m_Name: PersistentEngine
+  m_TagString: PersistentEngine
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4524645762656864
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114114227903209185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dca974edcf2e4ba07fcc11484eaca5b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  optionsData:
+    language: 0
+    showSubtitles: 1
+    sfxVolume: 8
+    musicVolume: 5
+    speechVolume: 10
+    linkedVariables:
+--- !u!114 &114653317315616642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c90b0341e47a6c422e995a9d54349e74, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  localItems: []
+  craftingItems: []
+  unhandledCombine: {fileID: 0}
+  unhandledHotspot: {fileID: 0}
+  selectedItem:
+    count: 0
+    tex: {fileID: 0}
+    activeTex: {fileID: 0}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label:
+    altLabel:
+    id: 0
+    lineID: 0
+    useIconID: 0
+    binID: 0
+    isEditing: 0
+    recipeSlot: 0
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID:
+  hoverItem:
+    count: 0
+    tex: {fileID: 0}
+    activeTex: {fileID: 0}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label:
+    altLabel:
+    id: 0
+    lineID: 0
+    useIconID: 0
+    binID: 0
+    isEditing: 0
+    recipeSlot: 0
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID:
+  matchingInvInteractions:
+  highlightItem:
+    count: 0
+    tex: {fileID: 0}
+    activeTex: {fileID: 0}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label:
+    altLabel:
+    id: 0
+    lineID: 0
+    useIconID: 0
+    binID: 0
+    isEditing: 0
+    recipeSlot: 0
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID:
+--- !u!114 &114282976648681259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6fbeb3941631751040c6aebfe53f27e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  globalVars: []
+--- !u!114 &114647936005814119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3ee8ed94981bd3ba7fc4f8e1c4162d7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  gameState: 0
+  cursorIsOff: 0
+  inputIsOff: 0
+  interactionIsOff: 0
+  menuIsOff: 0
+  movementIsOff: 0
+  cameraIsOff: 0
+  triggerIsOff: 0
+  playerIsOff: 0
+  playedGlobalOnStart: 0
+  tempFadeTexture: {fileID: 0}
+--- !u!114 &114720842914380107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80148b5d6238138d179123ab498ebab4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  previousScene: -1
+  previousSceneName:
+--- !u!114 &114784631993793734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0edae4bdf19ce0baa27a2754e347929, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  loadingGame: 0
+--- !u!114 &114882492236070801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d807da29ce47a2cbb647c1aeae2f3f80, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  allLevelData: []
+--- !u!114 &114452233320413414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1826287729173264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72de4fdceae0422ea5afcfec5f3bcc65, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  lockSave: 0
