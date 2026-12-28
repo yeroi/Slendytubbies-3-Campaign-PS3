@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using System.IO;
@@ -21,6 +21,7 @@ public static class ChapterBuild {
  }
  public static void PC(){Build(BuildTarget.StandaloneWindows64,"PCDS3/Campaign/Campaign.exe");}
  public static void PS3(){
+ PlayerSettings.bundleVersion="1.0.2";
     EditorUserBuildSettings.sceBuildSubtarget=SCEBuildSubtarget.HddTitle;
     EditorUserBuildSettings.development=false;
     SL1TerrainBuild.ApplyTarget();
