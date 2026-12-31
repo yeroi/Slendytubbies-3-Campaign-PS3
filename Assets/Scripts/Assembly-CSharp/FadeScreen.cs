@@ -41,7 +41,7 @@ public class FadeScreen : MonoBehaviour
 		{
 			if (fadetime < maxFade)
 			{
-				fadetime += Time.deltaTime * (float)speed;
+				fadetime += Time.unscaledDeltaTime * (float)speed;
 			}
 			else
 			{
@@ -52,7 +52,7 @@ public class FadeScreen : MonoBehaviour
 		{
 			if (fadetime > 1f)
 			{
-				fadetime -= Time.deltaTime * (float)speed;
+				fadetime -= Time.unscaledDeltaTime * (float)speed;
 			}
 			else
 			{
@@ -65,7 +65,7 @@ public class FadeScreen : MonoBehaviour
 		}
 		else
 		{
-			GetComponent<GUITexture>().color = new Color(GetComponent<GUITexture>().color.r, GetComponent<GUITexture>().color.g, GetComponent<GUITexture>().color.b, fadetime / 255f);
+			GetComponent<DemoTexture>().color = new Color(GetComponent<DemoTexture>().color.r, GetComponent<DemoTexture>().color.g, GetComponent<DemoTexture>().color.b, fadetime / 255f);
 		}
 		if (isFlash && !fadein)
 		{
@@ -82,6 +82,17 @@ public class FadeScreen : MonoBehaviour
 		}
 	}
 
+    public void ClearImmediately(){
+        fadein=fadeout=isFlash=beginFadeOut=false;fadetime=0f;
+        if(newGUI){
+            var image=GetComponent<Image>();
+            if(image){var c=image.color;c.a=0;image.color=c;}
+        }else{
+            var texture=GetComponent<DemoTexture>();
+            if(texture){var c=texture.color;c.a=0;texture.color=c;}
+        }
+    }
+
 	public void FadeIn()
 	{
 		if (newGUI)
@@ -90,7 +101,7 @@ public class FadeScreen : MonoBehaviour
 		}
 		else
 		{
-			GetComponent<GUITexture>().color = new Color(GetComponent<GUITexture>().color.r, GetComponent<GUITexture>().color.g, GetComponent<GUITexture>().color.b, 0f);
+			GetComponent<DemoTexture>().color = new Color(GetComponent<DemoTexture>().color.r, GetComponent<DemoTexture>().color.g, GetComponent<DemoTexture>().color.b, 0f);
 		}
 		fadetime = 0f;
 		fadeout = false;
@@ -101,11 +112,11 @@ public class FadeScreen : MonoBehaviour
 	{
 		if (newGUI)
 		{
-			GetComponent<Image>().color = new Color(GetComponent<Image>().color.r, GetComponent<Image>().color.g, GetComponent<Image>().color.b, maxFade);
+			GetComponent<Image>().color = new Color(GetComponent<Image>().color.r, GetComponent<Image>().color.g, GetComponent<Image>().color.b, maxFade / 255f);
 		}
 		else
 		{
-			GetComponent<GUITexture>().color = new Color(GetComponent<GUITexture>().color.r, GetComponent<GUITexture>().color.g, GetComponent<GUITexture>().color.b, maxFade);
+			GetComponent<DemoTexture>().color = new Color(GetComponent<DemoTexture>().color.r, GetComponent<DemoTexture>().color.g, GetComponent<DemoTexture>().color.b, maxFade / 255f);
 		}
 		fadetime = maxFade;
 		fadeout = true;

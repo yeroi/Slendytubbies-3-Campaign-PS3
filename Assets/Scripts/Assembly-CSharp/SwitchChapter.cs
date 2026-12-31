@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using CodeStage.AntiCheat.ObscuredTypes;
@@ -56,6 +56,7 @@ public class SwitchChapter : MonoBehaviour
 	private bool canContinue;
 
 	private bool isContinue;
+    private bool foundChapter;
 
 	private void Awake()
 	{
@@ -74,6 +75,7 @@ public class SwitchChapter : MonoBehaviour
 			{
 				continue;
 			}
+            foundChapter=true;
 			if (chapters[i].skip)
 			{
 				canContinue = true;
@@ -99,7 +101,7 @@ public class SwitchChapter : MonoBehaviour
 				End.text = chapters[i].title[language];
 				autosavingButton.SetActive(false);
 			}
-			fadeScreen.fadeout = true;
+			if (fadeScreen) fadeScreen.FadeOut();
 			if (chapters[i].unlockHat != string.Empty)
 			{
 				ObscuredPrefs.SetString(chapters[i].unlockHat, "1");
@@ -109,10 +111,17 @@ public class SwitchChapter : MonoBehaviour
 
 	private IEnumerator Start()
 	{
-		yield return new WaitForSeconds(7f);
+        if(isContinue)yield break;
+        if(!foundChapter){
+            yield return null;
+            while(ChapterTransition.Busy)yield return null;
+            ChapterTransition.Load(chapterName);
+            yield break;
+        }
+        yield return new WaitForSecondsRealtime(7f);
 		if (!isEnding)
 		{
-			anyKeyText.enabled = true;
+			if(anyKeyText)anyKeyText.enabled = true;
 		}
 		canContinue = true;
 	}
@@ -137,16 +146,16 @@ public class SwitchChapter : MonoBehaviour
 	{
 		if (!isEnding)
 		{
-			anyKeyText.enabled = false;
+			if(anyKeyText)anyKeyText.enabled = false;
 		}
-		fadeScreen.fadein = true;
-		yield return new WaitForSeconds(5f);
+		if(fadeScreen)fadeScreen.FadeIn();
+		yield return new WaitForSecondsRealtime(5f);
 		if (!isEnding)
 		{
-			SceneManager.LoadScene(chapterName);
+			ChapterTransition.Load(chapterName);
 			yield break;
 		}
 		PlayerPrefs.SetString("Chapter", "Chapter 3_1");
-		SceneManager.LoadScene("Credits");
+		ChapterTransition.Load("Credits");
 	}
 }

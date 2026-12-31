@@ -70,6 +70,12 @@ public class MainMenu : MonoBehaviour
 	int langIndex; bool langConfirm; float repeat;
     private void Update()
     {
+        if(!transitioning && !PadPointer.Active && PadPointer.TriggerDown()){
+            var es=UnityEngine.EventSystems.EventSystem.current;
+            if(es && es.currentSelectedGameObject)
+                UnityEngine.EventSystems.ExecuteEvents.Execute(es.currentSelectedGameObject,
+                    new UnityEngine.EventSystems.BaseEventData(es),UnityEngine.EventSystems.ExecuteEvents.submitHandler);
+        }
         if(showLanguageOptions&&languages.Count>0){
             float axis=Input.GetAxisRaw("Vertical");
             if(Mathf.Abs(axis)<.5f)repeat=0;
@@ -128,11 +134,14 @@ public class MainMenu : MonoBehaviour
 
 	private IEnumerator GoToLoading(string sceneName)
 	{
-		MenuItems.SetActive(false);
-		fadeMusic = true;
-		fadeScreen.fadein = true;
-		yield return new WaitForSeconds(4f);
-		SceneManager.LoadScene(sceneName);
+        if(transitioning)yield break;
+        transitioning=true;
+        Time.timeScale=1f;
+        if(MenuItems)MenuItems.SetActive(false);
+        fadeMusic=true;
+        if(fadeScreen)fadeScreen.FadeIn();
+        yield return new WaitForSecondsRealtime(4f);
+        ChapterTransition.Load(sceneName);
 	}
 
 	public void QuitGame()
