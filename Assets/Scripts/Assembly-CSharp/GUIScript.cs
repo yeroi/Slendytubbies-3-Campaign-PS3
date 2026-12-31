@@ -69,87 +69,87 @@ public class GUIScript : MonoBehaviour
 	private void OnGUI()
 	{
 		scrollPos2 = GUI.BeginScrollView(new Rect(10f, 10f, 120f, 285f), scrollPos2, new Rect(0f, 0f, 100f, 525f));
-		if (GUI.Button(new Rect(0f, 0f, 100f, 20f), "Idle Stand"))
+		if (PadPointer.Button(new Rect(0f, 0f, 100f, 20f), "Idle Stand"))
 		{
 			IdleStand();
 		}
-		if (GUI.Button(new Rect(0f, 25f, 100f, 20f), "Idle Ready"))
+		if (PadPointer.Button(new Rect(0f, 25f, 100f, 20f), "Idle Ready"))
 		{
 			IdleReady();
 		}
-		if (GUI.Button(new Rect(0f, 50f, 100f, 20f), "Idle Monster"))
+		if (PadPointer.Button(new Rect(0f, 50f, 100f, 20f), "Idle Monster"))
 		{
 			IdleMonster();
 		}
-		if (GUI.Button(new Rect(0f, 75f, 100f, 20f), "Weapon Stand"))
+		if (PadPointer.Button(new Rect(0f, 75f, 100f, 20f), "Weapon Stand"))
 		{
 			WeaponStand();
 		}
-		if (GUI.Button(new Rect(0f, 100f, 100f, 20f), "Pistol Ready"))
+		if (PadPointer.Button(new Rect(0f, 100f, 100f, 20f), "Pistol Ready"))
 		{
 			PistolReady();
 		}
-		if (GUI.Button(new Rect(0f, 125f, 100f, 20f), "1 Hand Sword"))
+		if (PadPointer.Button(new Rect(0f, 125f, 100f, 20f), "1 Hand Sword"))
 		{
 			OneHandSwordIdle();
 		}
-		if (GUI.Button(new Rect(0f, 150f, 100f, 20f), "Bow"))
+		if (PadPointer.Button(new Rect(0f, 150f, 100f, 20f), "Bow"))
 		{
 			BowIdle();
 		}
-		if (GUI.Button(new Rect(0f, 175f, 100f, 20f), "Motorbike"))
+		if (PadPointer.Button(new Rect(0f, 175f, 100f, 20f), "Motorbike"))
 		{
 			MotorbikeIdle();
 		}
-		if (GUI.Button(new Rect(0f, 200f, 100f, 20f), "RollerBlade"))
+		if (PadPointer.Button(new Rect(0f, 200f, 100f, 20f), "RollerBlade"))
 		{
 			RollerBladeStand();
 		}
-		if (GUI.Button(new Rect(0f, 225f, 100f, 20f), "Skateboard"))
+		if (PadPointer.Button(new Rect(0f, 225f, 100f, 20f), "Skateboard"))
 		{
 			SkateboardIdle();
 		}
-		if (GUI.Button(new Rect(0f, 250f, 100f, 20f), "Climbing"))
+		if (PadPointer.Button(new Rect(0f, 250f, 100f, 20f), "Climbing"))
 		{
 			ClimbIdle();
 		}
-		if (GUI.Button(new Rect(0f, 275f, 100f, 20f), "Office"))
+		if (PadPointer.Button(new Rect(0f, 275f, 100f, 20f), "Office"))
 		{
 			OfficeSitting();
 		}
-		if (GUI.Button(new Rect(0f, 300f, 100f, 20f), "Swimming"))
+		if (PadPointer.Button(new Rect(0f, 300f, 100f, 20f), "Swimming"))
 		{
 			Swim();
 		}
-		if (GUI.Button(new Rect(0f, 325f, 100f, 20f), "Wand/Staff"))
+		if (PadPointer.Button(new Rect(0f, 325f, 100f, 20f), "Wand/Staff"))
 		{
 			WandStand();
 		}
-		if (GUI.Button(new Rect(0f, 350f, 100f, 20f), "Cards"))
+		if (PadPointer.Button(new Rect(0f, 350f, 100f, 20f), "Cards"))
 		{
 			DealerIdle();
 		}
-		if (GUI.Button(new Rect(0f, 375f, 100f, 20f), "Breakdancing"))
+		if (PadPointer.Button(new Rect(0f, 375f, 100f, 20f), "Breakdancing"))
 		{
 			SixStep();
 		}
-		if (GUI.Button(new Rect(0f, 400f, 100f, 20f), "Katana"))
+		if (PadPointer.Button(new Rect(0f, 400f, 100f, 20f), "Katana"))
 		{
 			KatanaNinjaDraw();
 		}
-		if (GUI.Button(new Rect(0f, 425f, 100f, 20f), "Soccer"))
+		if (PadPointer.Button(new Rect(0f, 425f, 100f, 20f), "Soccer"))
 		{
 			Soccer();
 		}
-		if (GUI.Button(new Rect(0f, 450f, 100f, 20f), "Giant"))
+		if (PadPointer.Button(new Rect(0f, 450f, 100f, 20f), "Giant"))
 		{
 			Giant();
 		}
-		if (GUI.Button(new Rect(0f, 475f, 100f, 20f), "Zombie"))
+		if (PadPointer.Button(new Rect(0f, 475f, 100f, 20f), "Zombie"))
 		{
 			Zombie();
 		}
-		if (GUI.Button(new Rect(0f, 500f, 100f, 20f), "IceHockey"))
+		if (PadPointer.Button(new Rect(0f, 500f, 100f, 20f), "IceHockey"))
 		{
 			IceHockeyIdle();
 		}
@@ -157,415 +157,415 @@ public class GUIScript : MonoBehaviour
 		if (idleStandbool)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 150f, 285f), scrollPosition, new Rect(0f, 0f, 120f, 2600f));
-			if (GUI.Button(new Rect(0f, 0f, 100f, 20f), "Idle Cheer"))
+			if (PadPointer.Button(new Rect(0f, 0f, 100f, 20f), "Idle Cheer"))
 			{
 				IdleCheer();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 120f, 20f), "Idle Come Here"))
+			if (PadPointer.Button(new Rect(0f, 25f, 120f, 20f), "Idle Come Here"))
 			{
 				ComeHere();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 120f, 20f), "Idle Keep Back"))
+			if (PadPointer.Button(new Rect(0f, 50f, 120f, 20f), "Idle Keep Back"))
 			{
 				IdleKeepBack();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 100f, 20f), "Idle Sad"))
+			if (PadPointer.Button(new Rect(0f, 75f, 100f, 20f), "Idle Sad"))
 			{
 				IdleSad();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 100f, 20f), "Idle Walk"))
+			if (PadPointer.Button(new Rect(0f, 100f, 100f, 20f), "Idle Walk"))
 			{
 				IdleWalk();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 120f, 20f), "Idle Strafe Right"))
+			if (PadPointer.Button(new Rect(0f, 125f, 120f, 20f), "Idle Strafe Right"))
 			{
 				IdleStrafeRight();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 120f, 20f), "Idle Strafe Left"))
+			if (PadPointer.Button(new Rect(0f, 150f, 120f, 20f), "Idle Strafe Left"))
 			{
 				IdleStrafeLeft();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 120f, 20f), "Strafe Run Left"))
+			if (PadPointer.Button(new Rect(0f, 175f, 120f, 20f), "Strafe Run Left"))
 			{
 				StrafeRunLeft();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 120f, 20f), "Strafe Run Right"))
+			if (PadPointer.Button(new Rect(0f, 200f, 120f, 20f), "Strafe Run Right"))
 			{
 				StrafeRunRight();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 120f, 20f), "Run Backward"))
+			if (PadPointer.Button(new Rect(0f, 225f, 120f, 20f), "Run Backward"))
 			{
 				RunBackward();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 120f, 20f), "Run Back Left"))
+			if (PadPointer.Button(new Rect(0f, 250f, 120f, 20f), "Run Back Left"))
 			{
 				RunBackLeft();
 			}
-			if (GUI.Button(new Rect(0f, 275f, 120f, 20f), "Run Back Right"))
+			if (PadPointer.Button(new Rect(0f, 275f, 120f, 20f), "Run Back Right"))
 			{
 				RunBackRight();
 			}
-			if (GUI.Button(new Rect(0f, 300f, 120f, 20f), "Cowboy1HandDraw"))
+			if (PadPointer.Button(new Rect(0f, 300f, 120f, 20f), "Cowboy1HandDraw"))
 			{
 				Cowboy1HandDraw();
 			}
-			if (GUI.Button(new Rect(0f, 325f, 120f, 20f), "Crate Push"))
+			if (PadPointer.Button(new Rect(0f, 325f, 120f, 20f), "Crate Push"))
 			{
 				CratePush();
 			}
-			if (GUI.Button(new Rect(0f, 350f, 120f, 20f), "Crate Pull"))
+			if (PadPointer.Button(new Rect(0f, 350f, 120f, 20f), "Crate Pull"))
 			{
 				CratePull();
 			}
-			if (GUI.Button(new Rect(0f, 375f, 120f, 20f), "Idle 90 Deg Turns"))
+			if (PadPointer.Button(new Rect(0f, 375f, 120f, 20f), "Idle 90 Deg Turns"))
 			{
 				IdleTurns();
 			}
-			if (GUI.Button(new Rect(0f, 400f, 120f, 20f), "Idle Meditate"))
+			if (PadPointer.Button(new Rect(0f, 400f, 120f, 20f), "Idle Meditate"))
 			{
 				IdleMeditate();
 			}
-			if (GUI.Button(new Rect(0f, 425f, 120f, 20f), "Idle 180"))
+			if (PadPointer.Button(new Rect(0f, 425f, 120f, 20f), "Idle 180"))
 			{
 				Idle180();
 			}
-			if (GUI.Button(new Rect(0f, 450f, 120f, 20f), "Idle Button Press"))
+			if (PadPointer.Button(new Rect(0f, 450f, 120f, 20f), "Idle Button Press"))
 			{
 				IdleButtonPress();
 			}
-			if (GUI.Button(new Rect(0f, 475f, 120f, 20f), "Idle Typing"))
+			if (PadPointer.Button(new Rect(0f, 475f, 120f, 20f), "Idle Typing"))
 			{
 				IdleTyping();
 			}
-			if (GUI.Button(new Rect(0f, 500f, 120f, 20f), "Idle Stun"))
+			if (PadPointer.Button(new Rect(0f, 500f, 120f, 20f), "Idle Stun"))
 			{
 				IdleStun();
 			}
-			if (GUI.Button(new Rect(0f, 525f, 120f, 20f), "Wood Cut"))
+			if (PadPointer.Button(new Rect(0f, 525f, 120f, 20f), "Wood Cut"))
 			{
 				WoodCut();
 			}
-			if (GUI.Button(new Rect(0f, 550f, 120f, 20f), "Worker Hammer"))
+			if (PadPointer.Button(new Rect(0f, 550f, 120f, 20f), "Worker Hammer"))
 			{
 				WorkerHammer();
 			}
-			if (GUI.Button(new Rect(0f, 575f, 120f, 20f), "Worker Hammer 2"))
+			if (PadPointer.Button(new Rect(0f, 575f, 120f, 20f), "Worker Hammer 2"))
 			{
 				WorkerHammer2();
 			}
-			if (GUI.Button(new Rect(0f, 600f, 120f, 20f), "Worker Pickaxe"))
+			if (PadPointer.Button(new Rect(0f, 600f, 120f, 20f), "Worker Pickaxe"))
 			{
 				WorkerPickaxe();
 			}
-			if (GUI.Button(new Rect(0f, 625f, 120f, 20f), "Worker Pickaxe 2"))
+			if (PadPointer.Button(new Rect(0f, 625f, 120f, 20f), "Worker Pickaxe 2"))
 			{
 				WorkerPickaxe2();
 			}
-			if (GUI.Button(new Rect(0f, 650f, 120f, 20f), "Worker Shovel"))
+			if (PadPointer.Button(new Rect(0f, 650f, 120f, 20f), "Worker Shovel"))
 			{
 				WorkerShovel();
 			}
-			if (GUI.Button(new Rect(0f, 675f, 120f, 20f), "Worker Shovel 2"))
+			if (PadPointer.Button(new Rect(0f, 675f, 120f, 20f), "Worker Shovel 2"))
 			{
 				WorkerShovel2();
 			}
-			if (GUI.Button(new Rect(0f, 700f, 120f, 20f), "Idle Spew"))
+			if (PadPointer.Button(new Rect(0f, 700f, 120f, 20f), "Idle Spew"))
 			{
 				IdleSpew();
 			}
-			if (GUI.Button(new Rect(0f, 725f, 120f, 20f), "Idle Mouth Wipe"))
+			if (PadPointer.Button(new Rect(0f, 725f, 120f, 20f), "Idle Mouth Wipe"))
 			{
 				IdleMouthWipe();
 			}
-			if (GUI.Button(new Rect(0f, 750f, 120f, 20f), "Crawl Idle"))
+			if (PadPointer.Button(new Rect(0f, 750f, 120f, 20f), "Crawl Idle"))
 			{
 				CrawlIdle();
 			}
-			if (GUI.Button(new Rect(0f, 775f, 120f, 20f), "Crawl Locomotion"))
+			if (PadPointer.Button(new Rect(0f, 775f, 120f, 20f), "Crawl Locomotion"))
 			{
 				CrawlLocomotion();
 			}
-			if (GUI.Button(new Rect(0f, 800f, 120f, 20f), "Prone Idle"))
+			if (PadPointer.Button(new Rect(0f, 800f, 120f, 20f), "Prone Idle"))
 			{
 				ProneIdle();
 			}
-			if (GUI.Button(new Rect(0f, 825f, 120f, 20f), "Prone Locomotion"))
+			if (PadPointer.Button(new Rect(0f, 825f, 120f, 20f), "Prone Locomotion"))
 			{
 				ProneLocomotion();
 			}
-			if (GUI.Button(new Rect(0f, 850f, 120f, 20f), "Idle Feed Throw"))
+			if (PadPointer.Button(new Rect(0f, 850f, 120f, 20f), "Idle Feed Throw"))
 			{
 				IdleFeedThrow();
 			}
-			if (GUI.Button(new Rect(0f, 875f, 120f, 20f), "Idle Standing Jump"))
+			if (PadPointer.Button(new Rect(0f, 875f, 120f, 20f), "Idle Standing Jump"))
 			{
 				IdleStandingJump();
 			}
-			if (GUI.Button(new Rect(0f, 900f, 120f, 20f), "Yawn"))
+			if (PadPointer.Button(new Rect(0f, 900f, 120f, 20f), "Yawn"))
 			{
 				Yawn();
 			}
-			if (GUI.Button(new Rect(0f, 925f, 120f, 20f), "Heel Click"))
+			if (PadPointer.Button(new Rect(0f, 925f, 120f, 20f), "Heel Click"))
 			{
 				HeelClick();
 			}
-			if (GUI.Button(new Rect(0f, 950f, 120f, 20f), "Vader Choke"))
+			if (PadPointer.Button(new Rect(0f, 950f, 120f, 20f), "Vader Choke"))
 			{
 				VaderChoke();
 			}
-			if (GUI.Button(new Rect(0f, 975f, 120f, 20f), "Watering Can Idle"))
+			if (PadPointer.Button(new Rect(0f, 975f, 120f, 20f), "Watering Can Idle"))
 			{
 				WateringCan();
 			}
-			if (GUI.Button(new Rect(0f, 1000f, 120f, 20f), "Watering Can Watering"))
+			if (PadPointer.Button(new Rect(0f, 1000f, 120f, 20f), "Watering Can Watering"))
 			{
 				WateringCanWatering();
 			}
-			if (GUI.Button(new Rect(0f, 1025f, 120f, 20f), "Up Hill Walk"))
+			if (PadPointer.Button(new Rect(0f, 1025f, 120f, 20f), "Up Hill Walk"))
 			{
 				UpHillWalk();
 			}
-			if (GUI.Button(new Rect(0f, 1050f, 120f, 20f), "UphillWalk Hand Grab"))
+			if (PadPointer.Button(new Rect(0f, 1050f, 120f, 20f), "UphillWalk Hand Grab"))
 			{
 				UpHillWalkHandGrab();
 			}
-			if (GUI.Button(new Rect(0f, 1075f, 120f, 20f), "Walk Dehydrated"))
+			if (PadPointer.Button(new Rect(0f, 1075f, 120f, 20f), "Walk Dehydrated"))
 			{
 				WalkDehydrated();
 			}
-			if (GUI.Button(new Rect(0f, 1100f, 120f, 20f), "Idle Sand Cover"))
+			if (PadPointer.Button(new Rect(0f, 1100f, 120f, 20f), "Idle Sand Cover"))
 			{
 				IdleSandCover();
 			}
-			if (GUI.Button(new Rect(0f, 1125f, 120f, 20f), "Battle Roar"))
+			if (PadPointer.Button(new Rect(0f, 1125f, 120f, 20f), "Battle Roar"))
 			{
 				BattleRoar();
 			}
-			if (GUI.Button(new Rect(0f, 1150f, 120f, 20f), "Channel Cast Directed"))
+			if (PadPointer.Button(new Rect(0f, 1150f, 120f, 20f), "Channel Cast Directed"))
 			{
 				ChannelCastDirected();
 			}
-			if (GUI.Button(new Rect(0f, 1175f, 120f, 20f), "Channel Cast Omni"))
+			if (PadPointer.Button(new Rect(0f, 1175f, 120f, 20f), "Channel Cast Omni"))
 			{
 				ChannelCastOmni();
 			}
-			if (GUI.Button(new Rect(0f, 1200f, 120f, 20f), "Fire Breath"))
+			if (PadPointer.Button(new Rect(0f, 1200f, 120f, 20f), "Fire Breath"))
 			{
 				FireBreath();
 			}
-			if (GUI.Button(new Rect(0f, 1225f, 120f, 20f), "Mutilate"))
+			if (PadPointer.Button(new Rect(0f, 1225f, 120f, 20f), "Mutilate"))
 			{
 				Mutilate();
 			}
-			if (GUI.Button(new Rect(0f, 1250f, 120f, 20f), "Storm Strike"))
+			if (PadPointer.Button(new Rect(0f, 1250f, 120f, 20f), "Storm Strike"))
 			{
 				StormStrike();
 			}
-			if (GUI.Button(new Rect(0f, 1275f, 120f, 20f), "Walk Backward"))
+			if (PadPointer.Button(new Rect(0f, 1275f, 120f, 20f), "Walk Backward"))
 			{
 				WalkBackward();
 			}
-			if (GUI.Button(new Rect(0f, 1300f, 120f, 20f), "Flashlight"))
+			if (PadPointer.Button(new Rect(0f, 1300f, 120f, 20f), "Flashlight"))
 			{
 				Flashlight();
 			}
-			if (GUI.Button(new Rect(0f, 1325f, 120f, 20f), "ApplePick"))
+			if (PadPointer.Button(new Rect(0f, 1325f, 120f, 20f), "ApplePick"))
 			{
 				ApplePick();
 			}
-			if (GUI.Button(new Rect(0f, 1350f, 120f, 20f), "Arm Flex"))
+			if (PadPointer.Button(new Rect(0f, 1350f, 120f, 20f), "Arm Flex"))
 			{
 				ArmFlex();
 			}
-			if (GUI.Button(new Rect(0f, 1375f, 120f, 20f), "Arm Flex 2"))
+			if (PadPointer.Button(new Rect(0f, 1375f, 120f, 20f), "Arm Flex 2"))
 			{
 				ArmFlex2();
 			}
-			if (GUI.Button(new Rect(0f, 1400f, 120f, 20f), "Arm Flex 3"))
+			if (PadPointer.Button(new Rect(0f, 1400f, 120f, 20f), "Arm Flex 3"))
 			{
 				ArmFlex3();
 			}
-			if (GUI.Button(new Rect(0f, 1425f, 120f, 20f), "Arm Flex 4"))
+			if (PadPointer.Button(new Rect(0f, 1425f, 120f, 20f), "Arm Flex 4"))
 			{
 				ArmFlex4();
 			}
-			if (GUI.Button(new Rect(0f, 1450f, 120f, 20f), "Cheer Knees"))
+			if (PadPointer.Button(new Rect(0f, 1450f, 120f, 20f), "Cheer Knees"))
 			{
 				CheerKnees();
 			}
-			if (GUI.Button(new Rect(0f, 1475f, 120f, 20f), "Cheer Jump"))
+			if (PadPointer.Button(new Rect(0f, 1475f, 120f, 20f), "Cheer Jump"))
 			{
 				CheerJump();
 			}
-			if (GUI.Button(new Rect(0f, 1500f, 120f, 20f), "Elvis Legs"))
+			if (PadPointer.Button(new Rect(0f, 1500f, 120f, 20f), "Elvis Legs"))
 			{
 				ElvisLegs();
 			}
-			if (GUI.Button(new Rect(0f, 1525f, 120f, 20f), "Face Palm"))
+			if (PadPointer.Button(new Rect(0f, 1525f, 120f, 20f), "Face Palm"))
 			{
 				FacePalm();
 			}
-			if (GUI.Button(new Rect(0f, 1550f, 120f, 20f), "Fishing"))
+			if (PadPointer.Button(new Rect(0f, 1550f, 120f, 20f), "Fishing"))
 			{
 				Fishing();
 			}
-			if (GUI.Button(new Rect(0f, 1575f, 120f, 20f), "Fist Pump"))
+			if (PadPointer.Button(new Rect(0f, 1575f, 120f, 20f), "Fist Pump"))
 			{
 				FistPump();
 			}
-			if (GUI.Button(new Rect(0f, 1600f, 120f, 20f), "Fist Pump 2"))
+			if (PadPointer.Button(new Rect(0f, 1600f, 120f, 20f), "Fist Pump 2"))
 			{
 				FistPump2();
 			}
-			if (GUI.Button(new Rect(0f, 1625f, 120f, 20f), "Gesture Crowd Pump"))
+			if (PadPointer.Button(new Rect(0f, 1625f, 120f, 20f), "Gesture Crowd Pump"))
 			{
 				GestureCrowdPump();
 			}
-			if (GUI.Button(new Rect(0f, 1650f, 120f, 20f), "Gesture Cut Throat"))
+			if (PadPointer.Button(new Rect(0f, 1650f, 120f, 20f), "Gesture Cut Throat"))
 			{
 				GestureCutThroat();
 			}
-			if (GUI.Button(new Rect(0f, 1675f, 120f, 20f), "Gesture Hand Up"))
+			if (PadPointer.Button(new Rect(0f, 1675f, 120f, 20f), "Gesture Hand Up"))
 			{
 				GestureHandUp();
 			}
-			if (GUI.Button(new Rect(0f, 1700f, 120f, 20f), "Gesture No Fear"))
+			if (PadPointer.Button(new Rect(0f, 1700f, 120f, 20f), "Gesture No Fear"))
 			{
 				GestureNoFear();
 			}
-			if (GUI.Button(new Rect(0f, 1725f, 120f, 20f), "Gesture Wonderful"))
+			if (PadPointer.Button(new Rect(0f, 1725f, 120f, 20f), "Gesture Wonderful"))
 			{
 				GestureWonderful();
 			}
-			if (GUI.Button(new Rect(0f, 1750f, 120f, 20f), "Gesture Chest Pump Salute"))
+			if (PadPointer.Button(new Rect(0f, 1750f, 120f, 20f), "Gesture Chest Pump Salute"))
 			{
 				GestureChestPumpSalute();
 			}
-			if (GUI.Button(new Rect(0f, 1775f, 120f, 20f), "Idle Sad Hips"))
+			if (PadPointer.Button(new Rect(0f, 1775f, 120f, 20f), "Idle Sad Hips"))
 			{
 				IdleSadHips();
 			}
-			if (GUI.Button(new Rect(0f, 1800f, 120f, 20f), "Karate Greet"))
+			if (PadPointer.Button(new Rect(0f, 1800f, 120f, 20f), "Karate Greet"))
 			{
 				KarateGreet();
 			}
-			if (GUI.Button(new Rect(0f, 1825f, 120f, 20f), "Look Up"))
+			if (PadPointer.Button(new Rect(0f, 1825f, 120f, 20f), "Look Up"))
 			{
 				LookUp();
 			}
-			if (GUI.Button(new Rect(0f, 1850f, 120f, 20f), "Reveling"))
+			if (PadPointer.Button(new Rect(0f, 1850f, 120f, 20f), "Reveling"))
 			{
 				Reveling();
 			}
-			if (GUI.Button(new Rect(0f, 1875f, 120f, 20f), "Roar"))
+			if (PadPointer.Button(new Rect(0f, 1875f, 120f, 20f), "Roar"))
 			{
 				Roar();
 			}
-			if (GUI.Button(new Rect(0f, 1900f, 120f, 20f), "Pointing"))
+			if (PadPointer.Button(new Rect(0f, 1900f, 120f, 20f), "Pointing"))
 			{
 				Pointing();
 			}
-			if (GUI.Button(new Rect(0f, 1925f, 120f, 20f), "Russian Dance"))
+			if (PadPointer.Button(new Rect(0f, 1925f, 120f, 20f), "Russian Dance"))
 			{
 				RussianDance();
 			}
-			if (GUI.Button(new Rect(0f, 1950f, 120f, 20f), "Running Dance"))
+			if (PadPointer.Button(new Rect(0f, 1950f, 120f, 20f), "Running Dance"))
 			{
 				RunningDance();
 			}
-			if (GUI.Button(new Rect(0f, 1975f, 120f, 20f), "Sat Night Fever"))
+			if (PadPointer.Button(new Rect(0f, 1975f, 120f, 20f), "Sat Night Fever"))
 			{
 				SatNightFever();
 			}
-			if (GUI.Button(new Rect(0f, 2025f, 120f, 20f), "Walk Injured"))
+			if (PadPointer.Button(new Rect(0f, 2025f, 120f, 20f), "Walk Injured"))
 			{
 				WalkInjured();
 			}
-			if (GUI.Button(new Rect(0f, 2050f, 120f, 20f), "Knees Idle"))
+			if (PadPointer.Button(new Rect(0f, 2050f, 120f, 20f), "Knees Idle"))
 			{
 				KneesIdle();
 			}
-			if (GUI.Button(new Rect(0f, 2075f, 120f, 20f), "BackPack Off"))
+			if (PadPointer.Button(new Rect(0f, 2075f, 120f, 20f), "BackPack Off"))
 			{
 				BackPackOff();
 			}
-			if (GUI.Button(new Rect(0f, 2100f, 120f, 20f), "BackPackSearch"))
+			if (PadPointer.Button(new Rect(0f, 2100f, 120f, 20f), "BackPackSearch"))
 			{
 				BackPackSearch();
 			}
-			if (GUI.Button(new Rect(0f, 2125f, 120f, 20f), "Idle Eat"))
+			if (PadPointer.Button(new Rect(0f, 2125f, 120f, 20f), "Idle Eat"))
 			{
 				IdleEat();
 			}
-			if (GUI.Button(new Rect(0f, 2150f, 120f, 20f), "Idle Drink"))
+			if (PadPointer.Button(new Rect(0f, 2150f, 120f, 20f), "Idle Drink"))
 			{
 				IdleDrink();
 			}
-			if (GUI.Button(new Rect(0f, 2175f, 120f, 20f), "IdleBandage"))
+			if (PadPointer.Button(new Rect(0f, 2175f, 120f, 20f), "IdleBandage"))
 			{
 				IdleBandage();
 			}
-			if (GUI.Button(new Rect(0f, 2200f, 120f, 20f), "Loser"))
+			if (PadPointer.Button(new Rect(0f, 2200f, 120f, 20f), "Loser"))
 			{
 				Loser();
 			}
-			if (GUI.Button(new Rect(0f, 2225f, 120f, 20f), "Handstand"))
+			if (PadPointer.Button(new Rect(0f, 2225f, 120f, 20f), "Handstand"))
 			{
 				Handstand();
 			}
-			if (GUI.Button(new Rect(0f, 2250f, 120f, 20f), "ArmFlex5"))
+			if (PadPointer.Button(new Rect(0f, 2250f, 120f, 20f), "ArmFlex5"))
 			{
 				ArmFlex5();
 			}
-			if (GUI.Button(new Rect(0f, 2275f, 120f, 20f), "ArmFlex6"))
+			if (PadPointer.Button(new Rect(0f, 2275f, 120f, 20f), "ArmFlex6"))
 			{
 				ArmFlex6();
 			}
-			if (GUI.Button(new Rect(0f, 2300f, 120f, 20f), "BackPackGrab"))
+			if (PadPointer.Button(new Rect(0f, 2300f, 120f, 20f), "BackPackGrab"))
 			{
 				BackPackGrab();
 			}
-			if (GUI.Button(new Rect(0f, 2325f, 120f, 20f), "Whistle"))
+			if (PadPointer.Button(new Rect(0f, 2325f, 120f, 20f), "Whistle"))
 			{
 				Whistle();
 			}
-			if (GUI.Button(new Rect(0f, 2350f, 120f, 20f), "Suicide Head Shot"))
+			if (PadPointer.Button(new Rect(0f, 2350f, 120f, 20f), "Suicide Head Shot"))
 			{
 				SuicideHeadShot();
 			}
-			if (GUI.Button(new Rect(0f, 2375f, 120f, 20f), "Sexy Dance"))
+			if (PadPointer.Button(new Rect(0f, 2375f, 120f, 20f), "Sexy Dance"))
 			{
 				SexyDance();
 			}
-			if (GUI.Button(new Rect(0f, 2400f, 120f, 20f), "Sexy Dance 2"))
+			if (PadPointer.Button(new Rect(0f, 2400f, 120f, 20f), "Sexy Dance 2"))
 			{
 				SexyDance2();
 			}
-			if (GUI.Button(new Rect(0f, 2425f, 120f, 20f), "Sexy Dance 3"))
+			if (PadPointer.Button(new Rect(0f, 2425f, 120f, 20f), "Sexy Dance 3"))
 			{
 				SexyDance3();
 			}
-			if (GUI.Button(new Rect(0f, 2450f, 120f, 20f), "Wall Sit"))
+			if (PadPointer.Button(new Rect(0f, 2450f, 120f, 20f), "Wall Sit"))
 			{
 				WallSit();
 			}
-			if (GUI.Button(new Rect(0f, 2475f, 120f, 20f), "WoodSaw"))
+			if (PadPointer.Button(new Rect(0f, 2475f, 120f, 20f), "WoodSaw"))
 			{
 				WoodSaw();
 			}
-			if (GUI.Button(new Rect(0f, 2500f, 120f, 20f), "BlackSmithHammer"))
+			if (PadPointer.Button(new Rect(0f, 2500f, 120f, 20f), "BlackSmithHammer"))
 			{
 				BlackSmithHammer();
 			}
-			if (GUI.Button(new Rect(0f, 2525f, 120f, 20f), "BlackSmithForge"))
+			if (PadPointer.Button(new Rect(0f, 2525f, 120f, 20f), "BlackSmithForge"))
 			{
 				BlackSmithForge();
 			}
-			if (GUI.Button(new Rect(0f, 2550f, 120f, 20f), "Smoking 1"))
+			if (PadPointer.Button(new Rect(0f, 2550f, 120f, 20f), "Smoking 1"))
 			{
 				Smoking1();
 			}
-			if (GUI.Button(new Rect(0f, 2575f, 120f, 20f), "Smoking 2"))
+			if (PadPointer.Button(new Rect(0f, 2575f, 120f, 20f), "Smoking 2"))
 			{
 				Smoking2();
 			}
@@ -574,159 +574,159 @@ public class GUIScript : MonoBehaviour
 		else if (idleReadybool)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 975f));
-			if (GUI.Button(new Rect(0f, 0f, 100f, 20f), "Ready Fight") && animator.GetFloat("Curve") == 0f)
+			if (PadPointer.Button(new Rect(0f, 0f, 100f, 20f), "Ready Fight") && animator.GetFloat("Curve") == 0f)
 			{
 				IdleFight();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 100f, 20f), "Ready Crouch"))
+			if (PadPointer.Button(new Rect(0f, 25f, 100f, 20f), "Ready Crouch"))
 			{
 				IdleReadyCrouch();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 100f, 20f), "Crouch 180"))
+			if (PadPointer.Button(new Rect(0f, 50f, 100f, 20f), "Crouch 180"))
 			{
 				Crouch180();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 100f, 20f), "Crouch Walk"))
+			if (PadPointer.Button(new Rect(0f, 75f, 100f, 20f), "Crouch Walk"))
 			{
 				CrouchWalk();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Crouch Walk Backward"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Crouch Walk Backward"))
 			{
 				CrouchWalkBackward();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Crouch Strafe Left"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Crouch Strafe Left"))
 			{
 				CrouchStrafeLeft();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Crouch Strafe Right"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Crouch Strafe Right"))
 			{
 				CrouchStrafeRight();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 100f, 20f), "Ready Look"))
+			if (PadPointer.Button(new Rect(0f, 175f, 100f, 20f), "Ready Look"))
 			{
 				IdleReadyLook();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 150f, 20f), "Wizard 1 Hand Throw"))
+			if (PadPointer.Button(new Rect(0f, 200f, 150f, 20f), "Wizard 1 Hand Throw"))
 			{
 				Wizard1HandThrow();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 150f, 20f), "Wizard 2 Hand Throw"))
+			if (PadPointer.Button(new Rect(0f, 225f, 150f, 20f), "Wizard 2 Hand Throw"))
 			{
 				Wizard2HandThrow();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 150f, 20f), "Wizard Block"))
+			if (PadPointer.Button(new Rect(0f, 250f, 150f, 20f), "Wizard Block"))
 			{
 				WizardBlock();
 			}
-			if (GUI.Button(new Rect(0f, 275f, 150f, 20f), "Wizard Overhead"))
+			if (PadPointer.Button(new Rect(0f, 275f, 150f, 20f), "Wizard Overhead"))
 			{
 				WizardOverhead();
 			}
-			if (GUI.Button(new Rect(0f, 300f, 150f, 20f), "Wizard Power Up"))
+			if (PadPointer.Button(new Rect(0f, 300f, 150f, 20f), "Wizard Power Up"))
 			{
 				WizardPowerUp();
 			}
-			if (GUI.Button(new Rect(0f, 325f, 150f, 20f), "Wizard Eye Beam"))
+			if (PadPointer.Button(new Rect(0f, 325f, 150f, 20f), "Wizard Eye Beam"))
 			{
 				WizardEyeBeam();
 			}
-			if (GUI.Button(new Rect(0f, 350f, 150f, 20f), "Wizard Neo Block"))
+			if (PadPointer.Button(new Rect(0f, 350f, 150f, 20f), "Wizard Neo Block"))
 			{
 				WizardNeoBlock();
 			}
-			if (GUI.Button(new Rect(0f, 375f, 150f, 20f), "Idle Dodge Left"))
+			if (PadPointer.Button(new Rect(0f, 375f, 150f, 20f), "Idle Dodge Left"))
 			{
 				IdleDodgeLeft();
 			}
-			if (GUI.Button(new Rect(0f, 400f, 150f, 20f), "Idle Dodge Right"))
+			if (PadPointer.Button(new Rect(0f, 400f, 150f, 20f), "Idle Dodge Right"))
 			{
 				IdleDodgeRight();
 			}
-			if (GUI.Button(new Rect(0f, 425f, 150f, 20f), "Idle Die"))
+			if (PadPointer.Button(new Rect(0f, 425f, 150f, 20f), "Idle Die"))
 			{
 				IdleDie();
 			}
-			if (GUI.Button(new Rect(0f, 450f, 150f, 20f), "Idle Run"))
+			if (PadPointer.Button(new Rect(0f, 450f, 150f, 20f), "Idle Run"))
 			{
 				IdleRun();
 			}
-			if (GUI.Button(new Rect(0f, 475f, 150f, 20f), "Run Jump"))
+			if (PadPointer.Button(new Rect(0f, 475f, 150f, 20f), "Run Jump"))
 			{
 				RunJump();
 			}
-			if (GUI.Button(new Rect(0f, 500f, 150f, 20f), "Run Dive"))
+			if (PadPointer.Button(new Rect(0f, 500f, 150f, 20f), "Run Dive"))
 			{
 				RunDive();
 			}
-			if (GUI.Button(new Rect(0f, 525f, 150f, 20f), "Idle Fly"))
+			if (PadPointer.Button(new Rect(0f, 525f, 150f, 20f), "Idle Fly"))
 			{
 				IdleFly();
 			}
-			if (GUI.Button(new Rect(0f, 550f, 150f, 20f), "Fly Forward"))
+			if (PadPointer.Button(new Rect(0f, 550f, 150f, 20f), "Fly Forward"))
 			{
 				FlyForward();
 			}
-			if (GUI.Button(new Rect(0f, 575f, 150f, 20f), "Fly Backward"))
+			if (PadPointer.Button(new Rect(0f, 575f, 150f, 20f), "Fly Backward"))
 			{
 				FlyBackward();
 			}
-			if (GUI.Button(new Rect(0f, 600f, 150f, 20f), "Fly Left"))
+			if (PadPointer.Button(new Rect(0f, 600f, 150f, 20f), "Fly Left"))
 			{
 				FlyLeft();
 			}
-			if (GUI.Button(new Rect(0f, 625f, 150f, 20f), "Fly Right"))
+			if (PadPointer.Button(new Rect(0f, 625f, 150f, 20f), "Fly Right"))
 			{
 				FlyRight();
 			}
-			if (GUI.Button(new Rect(0f, 650f, 150f, 20f), "Fly Up"))
+			if (PadPointer.Button(new Rect(0f, 650f, 150f, 20f), "Fly Up"))
 			{
 				FlyUp();
 			}
-			if (GUI.Button(new Rect(0f, 675f, 150f, 20f), "Fly Down"))
+			if (PadPointer.Button(new Rect(0f, 675f, 150f, 20f), "Fly Down"))
 			{
 				FlyDown();
 			}
-			if (GUI.Button(new Rect(0f, 700f, 120f, 20f), "Running Slide"))
+			if (PadPointer.Button(new Rect(0f, 700f, 120f, 20f), "Running Slide"))
 			{
 				IdleSlide();
 			}
-			if (GUI.Button(new Rect(0f, 725f, 120f, 20f), "Idle Die 2"))
+			if (PadPointer.Button(new Rect(0f, 725f, 120f, 20f), "Idle Die 2"))
 			{
 				IdleDie2();
 			}
-			if (GUI.Button(new Rect(0f, 750f, 120f, 20f), "Loot"))
+			if (PadPointer.Button(new Rect(0f, 750f, 120f, 20f), "Loot"))
 			{
 				Loot();
 			}
-			if (GUI.Button(new Rect(0f, 775f, 120f, 20f), "SneakIdle"))
+			if (PadPointer.Button(new Rect(0f, 775f, 120f, 20f), "SneakIdle"))
 			{
 				SneakIdle();
 			}
-			if (GUI.Button(new Rect(0f, 800f, 120f, 20f), "SneakForward"))
+			if (PadPointer.Button(new Rect(0f, 800f, 120f, 20f), "SneakForward"))
 			{
 				SneakForward();
 			}
-			if (GUI.Button(new Rect(0f, 825f, 120f, 20f), "SneakBackward"))
+			if (PadPointer.Button(new Rect(0f, 825f, 120f, 20f), "SneakBackward"))
 			{
 				SneakBackward();
 			}
-			if (GUI.Button(new Rect(0f, 850f, 120f, 20f), "SneakLeft"))
+			if (PadPointer.Button(new Rect(0f, 850f, 120f, 20f), "SneakLeft"))
 			{
 				SneakLeft();
 			}
-			if (GUI.Button(new Rect(0f, 875f, 120f, 20f), "SneakRight"))
+			if (PadPointer.Button(new Rect(0f, 875f, 120f, 20f), "SneakRight"))
 			{
 				SneakRight();
 			}
-			if (GUI.Button(new Rect(0f, 900f, 120f, 20f), "Wall Run Left"))
+			if (PadPointer.Button(new Rect(0f, 900f, 120f, 20f), "Wall Run Left"))
 			{
 				WallRunLeft();
 			}
-			if (GUI.Button(new Rect(0f, 925f, 120f, 20f), "Wall Run Right"))
+			if (PadPointer.Button(new Rect(0f, 925f, 120f, 20f), "Wall Run Right"))
 			{
 				WallRunRight();
 			}
-			if (GUI.Button(new Rect(0f, 950f, 120f, 20f), "Roll"))
+			if (PadPointer.Button(new Rect(0f, 950f, 120f, 20f), "Roll"))
 			{
 				Roll();
 			}
@@ -735,31 +735,31 @@ public class GUIScript : MonoBehaviour
 		else if (idleFightbool)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 110f), scrollPosition, new Rect(0f, 0f, 150f, 175f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Back to Idle Ready"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Back to Idle Ready"))
 			{
 				IdleReady();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Front Kick"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Front Kick"))
 			{
 				FrontKick();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Face Hit"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Face Hit"))
 			{
 				FaceHit();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "L Hand Punch"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "L Hand Punch"))
 			{
 				LHandPunch();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "R Hand Punch"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "R Hand Punch"))
 			{
 				RHandPunch();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "360 Death"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "360 Death"))
 			{
 				SpinDeath();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "RoundHouse"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "RoundHouse"))
 			{
 				RoundHouse();
 			}
@@ -768,63 +768,63 @@ public class GUIScript : MonoBehaviour
 		else if (weaponStandbool)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 375f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Weapon Ready"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Weapon Ready"))
 			{
 				WeaponReady();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Weapon Instant"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Weapon Instant"))
 			{
 				WeaponInstant();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Weapon Fire"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Weapon Fire"))
 			{
 				WeaponFire();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Weapon Ready Fire"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Weapon Ready Fire"))
 			{
 				WeaponReadyFire();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Weapon Reload"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Weapon Reload"))
 			{
 				WeaponReload();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Shotgun Fire"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Shotgun Fire"))
 			{
 				ShotgunFire();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Shotgun Ready Fire"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Shotgun Ready Fire"))
 			{
 				ShotgunReadyFire();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 175f, 20f), "Shotgun Reload Chamber"))
+			if (PadPointer.Button(new Rect(0f, 175f, 175f, 20f), "Shotgun Reload Chamber"))
 			{
 				ShotgunReloadChamber();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 175f, 20f), "Shotgun Reload Magazine"))
+			if (PadPointer.Button(new Rect(0f, 200f, 175f, 20f), "Shotgun Reload Magazine"))
 			{
 				ShotgunReloadMagazine();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 150f, 20f), "Nade Throw"))
+			if (PadPointer.Button(new Rect(0f, 225f, 150f, 20f), "Nade Throw"))
 			{
 				NadeThrow();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 150f, 20f), "Weapon Run"))
+			if (PadPointer.Button(new Rect(0f, 250f, 150f, 20f), "Weapon Run"))
 			{
 				WeaponRun();
 			}
-			if (GUI.Button(new Rect(0f, 275f, 150f, 20f), "Weapon Strafe Run Left"))
+			if (PadPointer.Button(new Rect(0f, 275f, 150f, 20f), "Weapon Strafe Run Left"))
 			{
 				WeaponStrafeRunLeft();
 			}
-			if (GUI.Button(new Rect(0f, 300f, 150f, 20f), "Weapon Strafe Run Right"))
+			if (PadPointer.Button(new Rect(0f, 300f, 150f, 20f), "Weapon Strafe Run Right"))
 			{
 				WeaponStrafeRunRight();
 			}
-			if (GUI.Button(new Rect(0f, 325f, 150f, 20f), "Weapon Run Backward"))
+			if (PadPointer.Button(new Rect(0f, 325f, 150f, 20f), "Weapon Run Backward"))
 			{
 				WeaponRunBackward();
 			}
-			if (GUI.Button(new Rect(0f, 350f, 150f, 20f), "Weapon Stab"))
+			if (PadPointer.Button(new Rect(0f, 350f, 150f, 20f), "Weapon Stab"))
 			{
 				WeaponStab();
 			}
@@ -833,19 +833,19 @@ public class GUIScript : MonoBehaviour
 		else if (pistolReadybool)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 100f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Pistol Instant"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Pistol Instant"))
 			{
 				PistolInstant();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Pistol Fire"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Pistol Fire"))
 			{
 				PistolFire();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Pistol Reload"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Pistol Reload"))
 			{
 				PistolReload();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Pistol Quick Stab"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Pistol Quick Stab"))
 			{
 				PistolLeftHandStab();
 			}
@@ -854,87 +854,87 @@ public class GUIScript : MonoBehaviour
 		else if (oneHandSwordIdle)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 220f, 285f), scrollPosition, new Rect(0f, 0f, 200f, 525f));
-			if (GUI.Button(new Rect(0f, 0f, 200f, 20f), "1 Hand Sword Ready"))
+			if (PadPointer.Button(new Rect(0f, 0f, 200f, 20f), "1 Hand Sword Ready"))
 			{
 				OneHandSwordReady();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 200f, 20f), "1 Hand Sword Swing"))
+			if (PadPointer.Button(new Rect(0f, 25f, 200f, 20f), "1 Hand Sword Swing"))
 			{
 				OneHandSwordSwing();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 200f, 20f), "1 Hand Sword Back Swing"))
+			if (PadPointer.Button(new Rect(0f, 50f, 200f, 20f), "1 Hand Sword Back Swing"))
 			{
 				OneHandSwordBackSwing();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 200f, 20f), "1 Hand Sword Jab"))
+			if (PadPointer.Button(new Rect(0f, 75f, 200f, 20f), "1 Hand Sword Jab"))
 			{
 				OneHandSwordJab();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 200f, 20f), "1 Hand Sword Block"))
+			if (PadPointer.Button(new Rect(0f, 100f, 200f, 20f), "1 Hand Sword Block"))
 			{
 				OneHandSwordBlock();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 200f, 20f), "1 Hand Sword Shield Bash"))
+			if (PadPointer.Button(new Rect(0f, 125f, 200f, 20f), "1 Hand Sword Shield Bash"))
 			{
 				OneHandSwordShieldBash();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 200f, 20f), "1 Hand Sword Charge Up"))
+			if (PadPointer.Button(new Rect(0f, 150f, 200f, 20f), "1 Hand Sword Charge Up"))
 			{
 				OneHandSwordChargeUp();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 200f, 20f), "1 H Sword Charge Heavy Bash"))
+			if (PadPointer.Button(new Rect(0f, 175f, 200f, 20f), "1 H Sword Charge Heavy Bash"))
 			{
 				OneHandSwordChargeHeavyBash();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 200f, 20f), "1 Hand Sword Charge Swipe"))
+			if (PadPointer.Button(new Rect(0f, 200f, 200f, 20f), "1 Hand Sword Charge Swipe"))
 			{
 				OneHandSwordChargeSwipe();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 200f, 20f), "1 Hand Sword Run"))
+			if (PadPointer.Button(new Rect(0f, 225f, 200f, 20f), "1 Hand Sword Run"))
 			{
 				OneHandSwordRun();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 200f, 20f), "1 Hand Sword Strafe Left"))
+			if (PadPointer.Button(new Rect(0f, 250f, 200f, 20f), "1 Hand Sword Strafe Left"))
 			{
 				OneHandSwordStrafeLeft();
 			}
-			if (GUI.Button(new Rect(0f, 275f, 200f, 20f), "1 Hand Sword Strafe Right"))
+			if (PadPointer.Button(new Rect(0f, 275f, 200f, 20f), "1 Hand Sword Strafe Right"))
 			{
 				OneHandSwordStrafeRight();
 			}
-			if (GUI.Button(new Rect(0f, 300f, 200f, 20f), "1 Hand Sword Roll Attack"))
+			if (PadPointer.Button(new Rect(0f, 300f, 200f, 20f), "1 Hand Sword Roll Attack"))
 			{
 				OneHandSwordRollAttack();
 			}
-			if (GUI.Button(new Rect(0f, 325f, 200f, 20f), "1 Hand Heavy Swing"))
+			if (PadPointer.Button(new Rect(0f, 325f, 200f, 20f), "1 Hand Heavy Swing"))
 			{
 				OneHandHeavySwing();
 			}
-			if (GUI.Button(new Rect(0f, 350f, 200f, 20f), "1 Hand Heavy Swing 2"))
+			if (PadPointer.Button(new Rect(0f, 350f, 200f, 20f), "1 Hand Heavy Swing 2"))
 			{
 				OneHandHeavySwing2();
 			}
-			if (GUI.Button(new Rect(0f, 375f, 200f, 20f), "1 Hand Heavy Overhead"))
+			if (PadPointer.Button(new Rect(0f, 375f, 200f, 20f), "1 Hand Heavy Overhead"))
 			{
 				OneHandHeavyOverhead();
 			}
-			if (GUI.Button(new Rect(0f, 400f, 200f, 20f), "1 Hand Small Weapon Combo"))
+			if (PadPointer.Button(new Rect(0f, 400f, 200f, 20f), "1 Hand Small Weapon Combo"))
 			{
 				OneHandSmallWeaponCombo();
 			}
-			if (GUI.Button(new Rect(0f, 425f, 200f, 20f), "1 Hand Sword Jab Combo"))
+			if (PadPointer.Button(new Rect(0f, 425f, 200f, 20f), "1 Hand Sword Jab Combo"))
 			{
 				OneHandSwordJabCombo();
 			}
-			if (GUI.Button(new Rect(0f, 450f, 200f, 20f), "1 Hand Sword Jab Foot Push"))
+			if (PadPointer.Button(new Rect(0f, 450f, 200f, 20f), "1 Hand Sword Jab Foot Push"))
 			{
 				OneHandSwordJabFootPush();
 			}
-			if (GUI.Button(new Rect(0f, 475f, 200f, 20f), "1 Hand Sword Jab ready strafe left"))
+			if (PadPointer.Button(new Rect(0f, 475f, 200f, 20f), "1 Hand Sword Jab ready strafe left"))
 			{
 				OneHSwordStrafeLeft();
 			}
-			if (GUI.Button(new Rect(0f, 500f, 200f, 20f), "1 Hand Sword Jab ready strafe right"))
+			if (PadPointer.Button(new Rect(0f, 500f, 200f, 20f), "1 Hand Sword Jab ready strafe right"))
 			{
 				OneHSwordStrafeRight();
 			}
@@ -943,31 +943,31 @@ public class GUIScript : MonoBehaviour
 		else if (bowIdle)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 100f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Bow Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Bow Idle"))
 			{
 				BowIdle();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Bow Ready"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Bow Ready"))
 			{
 				BowReady();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Bow Instant"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Bow Instant"))
 			{
 				BowInstant();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Bow Fire"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Bow Fire"))
 			{
 				BowFire();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Bow Ready2"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Bow Ready2"))
 			{
 				BowReady2();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Bow Instant2"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Bow Instant2"))
 			{
 				BowInstant2();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Bow Fire2"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Bow Fire2"))
 			{
 				BowFire2();
 			}
@@ -976,107 +976,107 @@ public class GUIScript : MonoBehaviour
 		else if (motorbikeIdle)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 650f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Airwalk"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Airwalk"))
 			{
 				MotorbikeAirWalk();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Backward Sitting"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Backward Sitting"))
 			{
 				MotorbikeBackwardSitting();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Backward Sitting Cheer"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Backward Sitting Cheer"))
 			{
 				MotorbikeBackwardSittingCheer();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Backward Stand"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Backward Stand"))
 			{
 				MotorbikeBackwardStand();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Handlebar Sit"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Handlebar Sit"))
 			{
 				MotorbikeHandlebarSit();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Hand stand"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Hand stand"))
 			{
 				MotorbikeHandstand();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Head stand"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Head stand"))
 			{
 				MotorbikeHeadstand();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 150f, 20f), "Heart Attack"))
+			if (PadPointer.Button(new Rect(0f, 175f, 150f, 20f), "Heart Attack"))
 			{
 				MotorbikeHeartAttack();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 150f, 20f), "Look Back"))
+			if (PadPointer.Button(new Rect(0f, 200f, 150f, 20f), "Look Back"))
 			{
 				MotorbikeLookBack();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 150f, 20f), "Seat Stand"))
+			if (PadPointer.Button(new Rect(0f, 225f, 150f, 20f), "Seat Stand"))
 			{
 				MotorbikeSeatStand();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 150f, 20f), "Seat Stand Wheely"))
+			if (PadPointer.Button(new Rect(0f, 250f, 150f, 20f), "Seat Stand Wheely"))
 			{
 				MotorbikeSeatStandWheely();
 			}
-			if (GUI.Button(new Rect(0f, 275f, 150f, 20f), "Wheely"))
+			if (PadPointer.Button(new Rect(0f, 275f, 150f, 20f), "Wheely"))
 			{
 				MotorbikeWheely();
 			}
-			if (GUI.Button(new Rect(0f, 300f, 150f, 20f), "Wheely No Hands"))
+			if (PadPointer.Button(new Rect(0f, 300f, 150f, 20f), "Wheely No Hands"))
 			{
 				MotorbikeWheelyNoHands();
 			}
-			if (GUI.Button(new Rect(0f, 325f, 150f, 20f), "Lasso"))
+			if (PadPointer.Button(new Rect(0f, 325f, 150f, 20f), "Lasso"))
 			{
 				MotorbikeLasso();
 			}
-			if (GUI.Button(new Rect(0f, 350f, 150f, 20f), "Lasso Forward"))
+			if (PadPointer.Button(new Rect(0f, 350f, 150f, 20f), "Lasso Forward"))
 			{
 				MotorbikeLassoFwd();
 			}
-			if (GUI.Button(new Rect(0f, 375f, 150f, 20f), "Lasso Back"))
+			if (PadPointer.Button(new Rect(0f, 375f, 150f, 20f), "Lasso Back"))
 			{
 				MotorbikeLassoBack();
 			}
-			if (GUI.Button(new Rect(0f, 400f, 150f, 20f), "Lasso Left"))
+			if (PadPointer.Button(new Rect(0f, 400f, 150f, 20f), "Lasso Left"))
 			{
 				MotorbikeLassoLeft();
 			}
-			if (GUI.Button(new Rect(0f, 425f, 150f, 20f), "Lasso Right"))
+			if (PadPointer.Button(new Rect(0f, 425f, 150f, 20f), "Lasso Right"))
 			{
 				MotorbikeLassoRight();
 			}
-			if (GUI.Button(new Rect(0f, 450f, 150f, 20f), "Shoot Back"))
+			if (PadPointer.Button(new Rect(0f, 450f, 150f, 20f), "Shoot Back"))
 			{
 				MotorbikeShootBack();
 			}
-			if (GUI.Button(new Rect(0f, 475f, 150f, 20f), "Shoot Forward"))
+			if (PadPointer.Button(new Rect(0f, 475f, 150f, 20f), "Shoot Forward"))
 			{
 				MotorbikeShootFwd();
 			}
-			if (GUI.Button(new Rect(0f, 500f, 150f, 20f), "Shoot Left"))
+			if (PadPointer.Button(new Rect(0f, 500f, 150f, 20f), "Shoot Left"))
 			{
 				MotorbikeShootLeft();
 			}
-			if (GUI.Button(new Rect(0f, 525f, 150f, 20f), "Shoot Right"))
+			if (PadPointer.Button(new Rect(0f, 525f, 150f, 20f), "Shoot Right"))
 			{
 				MotorbikeShootRight();
 			}
-			if (GUI.Button(new Rect(0f, 550f, 150f, 20f), "Turn Left"))
+			if (PadPointer.Button(new Rect(0f, 550f, 150f, 20f), "Turn Left"))
 			{
 				MotorbikeTurnLeft();
 			}
-			if (GUI.Button(new Rect(0f, 575f, 150f, 20f), "Turn Right"))
+			if (PadPointer.Button(new Rect(0f, 575f, 150f, 20f), "Turn Right"))
 			{
 				MotorbikeTurnRight();
 			}
-			if (GUI.Button(new Rect(0f, 600f, 150f, 20f), "Special Flip"))
+			if (PadPointer.Button(new Rect(0f, 600f, 150f, 20f), "Special Flip"))
 			{
 				MotorbikeSpecialFlip();
 			}
-			if (GUI.Button(new Rect(0f, 625f, 150f, 20f), "Superman"))
+			if (PadPointer.Button(new Rect(0f, 625f, 150f, 20f), "Superman"))
 			{
 				MotorbikeSuperman();
 			}
@@ -1085,47 +1085,47 @@ public class GUIScript : MonoBehaviour
 		else if (rollerBlade)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 275f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Roller Blade Roll"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Roller Blade Roll"))
 			{
 				RollerBladeRoll();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Roller Blade Stop"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Roller Blade Stop"))
 			{
 				RollerBladeStop();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Roller Blade Jump"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Roller Blade Jump"))
 			{
 				RollerBladeJump();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Roller Crossover Right"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Roller Crossover Right"))
 			{
 				RollerBladeCrossoverRight();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Roller Crossover Left"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Roller Crossover Left"))
 			{
 				RollerBladeCrossoverLeft();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Roller Blade Back Flip"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Roller Blade Back Flip"))
 			{
 				RollerBladeBackFlip();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Roller Blade Front Flip"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Roller Blade Front Flip"))
 			{
 				RollerBladeFrontFlip();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 150f, 20f), "Roller Blade Skate Fwd"))
+			if (PadPointer.Button(new Rect(0f, 175f, 150f, 20f), "Roller Blade Skate Fwd"))
 			{
 				RollerBladeSkateFwd();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 150f, 20f), "Roller Blade Turn Left"))
+			if (PadPointer.Button(new Rect(0f, 200f, 150f, 20f), "Roller Blade Turn Left"))
 			{
 				RollerBladeTurnLeft();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 150f, 20f), "Roller Blade Turn Right"))
+			if (PadPointer.Button(new Rect(0f, 225f, 150f, 20f), "Roller Blade Turn Right"))
 			{
 				RollerBladeTurnRight();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 150f, 20f), "Roller Blade Grind Royale"))
+			if (PadPointer.Button(new Rect(0f, 250f, 150f, 20f), "Roller Blade Grind Royale"))
 			{
 				RollerBladeGrindRoyale();
 			}
@@ -1134,11 +1134,11 @@ public class GUIScript : MonoBehaviour
 		else if (skateboard)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 50f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Skateboard Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Skateboard Idle"))
 			{
 				SkateboardIdle();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "SkateboardKickPush"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "SkateboardKickPush"))
 			{
 				SkateboardKickPush();
 			}
@@ -1147,19 +1147,19 @@ public class GUIScript : MonoBehaviour
 		else if (climbing)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 100f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Climbing Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Climbing Idle"))
 			{
 				ClimbIdle();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Climb Up"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Climb Up"))
 			{
 				ClimbUp();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Climb Left"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Climb Left"))
 			{
 				ClimbLeft();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Climb Right"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Climb Right"))
 			{
 				ClimbRight();
 			}
@@ -1168,51 +1168,51 @@ public class GUIScript : MonoBehaviour
 		else if (office)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 300f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Sitting Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Sitting Idle"))
 			{
 				OfficeSitting();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Sitting Leg Cross"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Sitting Leg Cross"))
 			{
 				OfficeSittingLegCross();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Sitting 45 Degress leg"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Sitting 45 Degress leg"))
 			{
 				OfficeSitting45DegLeg();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Sitting 1 Leg Straight"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Sitting 1 Leg Straight"))
 			{
 				OfficeSitting1LegStraight();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Sitting Eyes Rub"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Sitting Eyes Rub"))
 			{
 				OfficeSittingEyesRub();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Sitting Hand Rest Finger Tap"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Sitting Hand Rest Finger Tap"))
 			{
 				OfficeSittingHandRestFingerTap();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Sitting Mouse Movement"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Sitting Mouse Movement"))
 			{
 				OfficeSittingMouseMovement();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 150f, 20f), "Sitting Reading"))
+			if (PadPointer.Button(new Rect(0f, 175f, 150f, 20f), "Sitting Reading"))
 			{
 				OfficeSittingReading();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 150f, 20f), "Sitting Reading Lean Back"))
+			if (PadPointer.Button(new Rect(0f, 200f, 150f, 20f), "Sitting Reading Lean Back"))
 			{
 				OfficeSittingReadingLeanBack();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 150f, 20f), "Sitting Reading Page Flip"))
+			if (PadPointer.Button(new Rect(0f, 225f, 150f, 20f), "Sitting Reading Page Flip"))
 			{
 				OfficeSittingReadingPageFlip();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 150f, 20f), "Sitting Reading Coffee Sip"))
+			if (PadPointer.Button(new Rect(0f, 250f, 150f, 20f), "Sitting Reading Coffee Sip"))
 			{
 				OfficeSittingReadingCoffeeSip();
 			}
-			if (GUI.Button(new Rect(0f, 275f, 120f, 20f), "Sewing"))
+			if (PadPointer.Button(new Rect(0f, 275f, 120f, 20f), "Sewing"))
 			{
 				Sewing();
 			}
@@ -1221,23 +1221,23 @@ public class GUIScript : MonoBehaviour
 		else if (swim)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 275f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Swim Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Swim Idle"))
 			{
 				Swim();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Swim Freestyle"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Swim Freestyle"))
 			{
 				SwimFreestyle();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Swim Dog Paddle"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Swim Dog Paddle"))
 			{
 				SwimDogPaddle();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Scuba Swim"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Scuba Swim"))
 			{
 				ScubaSwim();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Scuba OK"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Scuba OK"))
 			{
 				ScubaOK();
 			}
@@ -1246,31 +1246,31 @@ public class GUIScript : MonoBehaviour
 		else if (wand)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 275f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Wand Stand"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Wand Stand"))
 			{
 				WandStand();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Wand Attack"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Wand Attack"))
 			{
 				WandAttack();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Wand Attack 2"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Wand Attack 2"))
 			{
 				WandAttack2();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Staff Stand"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Staff Stand"))
 			{
 				StaffStand();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Staff Attack"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Staff Attack"))
 			{
 				StaffAttack();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Staff Heal"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Staff Heal"))
 			{
 				StaffHeal();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Staff Power Up"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Staff Power Up"))
 			{
 				StaffPowerUp();
 			}
@@ -1279,23 +1279,23 @@ public class GUIScript : MonoBehaviour
 		else if (cards)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 125f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Dealer Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Dealer Idle"))
 			{
 				DealerIdle();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Dealer Shuffle"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Dealer Shuffle"))
 			{
 				DealerShuffle();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Dealer Fan"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Dealer Fan"))
 			{
 				DealerFan();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Card Player Idle"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Card Player Idle"))
 			{
 				CardPlayerIdle();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Card Player Look"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Card Player Look"))
 			{
 				CardPlayerLook();
 			}
@@ -1304,27 +1304,27 @@ public class GUIScript : MonoBehaviour
 		else if (breakdance)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 125f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Six Step"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Six Step"))
 			{
 				SixStep();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "2000"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "2000"))
 			{
 				TwoThousand();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Deadman Float"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Deadman Float"))
 			{
 				DeadmanFloat();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Flares"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Flares"))
 			{
 				Flares();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Criticals"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Criticals"))
 			{
 				Criticals();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Windmill"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Windmill"))
 			{
 				Windmill();
 			}
@@ -1333,35 +1333,35 @@ public class GUIScript : MonoBehaviour
 		else if (katana)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 125f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Katana Ninja Draw"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Katana Ninja Draw"))
 			{
 				KatanaNinjaDraw();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Katana Ready"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Katana Ready"))
 			{
 				KatanaReady();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Katana Ready High"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Katana Ready High"))
 			{
 				KatanaReadyHigh();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Katana Ready Low"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Katana Ready Low"))
 			{
 				KatanaReadyLow();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Katana Vertical Swing"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Katana Vertical Swing"))
 			{
 				KatanaVerticalSwing();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Katana 45Deg Swing"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Katana 45Deg Swing"))
 			{
 				Katana45DegSwing();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Katana Horizontal Swing"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Katana Horizontal Swing"))
 			{
 				KatanaHorizontalSwing();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 150f, 20f), "Katana Upper Block"))
+			if (PadPointer.Button(new Rect(0f, 175f, 150f, 20f), "Katana Upper Block"))
 			{
 				KatanaUpperBlock();
 			}
@@ -1370,67 +1370,67 @@ public class GUIScript : MonoBehaviour
 		else if (soccer)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 400f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Keeper Ready"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Keeper Ready"))
 			{
 				SoccerKeeperReady();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Keeper Strafe Right"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Keeper Strafe Right"))
 			{
 				SoccerKeeperStrafeRight();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Keeper Strafe Left"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Keeper Strafe Left"))
 			{
 				SoccerKeeperStrafeLeft();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Keeper Jump"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Keeper Jump"))
 			{
 				SoccerKeeperJump();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "Keeper Strafe Dive Far Left"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "Keeper Strafe Dive Far Left"))
 			{
 				SoccerKeeperStrafeDiveFarLeft();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "Keeper Strafe Dive Far Right"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "Keeper Strafe Dive Far Right"))
 			{
 				SoccerKeeperStrafeDiveFarRight();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Keeper Strafe Dive Close Left"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Keeper Strafe Dive Close Left"))
 			{
 				SoccerKeeperStrafeDiveCloseLeft();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 150f, 20f), "Keeper Strafe Dive Close Right"))
+			if (PadPointer.Button(new Rect(0f, 175f, 150f, 20f), "Keeper Strafe Dive Close Right"))
 			{
 				SoccerKeeperStrafeDiveCloseRight();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 150f, 20f), "Soccer Throw"))
+			if (PadPointer.Button(new Rect(0f, 200f, 150f, 20f), "Soccer Throw"))
 			{
 				SoccerThrow();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 150f, 20f), "Soccer Tackle"))
+			if (PadPointer.Button(new Rect(0f, 225f, 150f, 20f), "Soccer Tackle"))
 			{
 				SoccerTackle();
 			}
-			if (GUI.Button(new Rect(0f, 250f, 150f, 20f), "Soccer Walk"))
+			if (PadPointer.Button(new Rect(0f, 250f, 150f, 20f), "Soccer Walk"))
 			{
 				SoccerWalk();
 			}
-			if (GUI.Button(new Rect(0f, 275f, 150f, 20f), "Soccer Start Kick"))
+			if (PadPointer.Button(new Rect(0f, 275f, 150f, 20f), "Soccer Start Kick"))
 			{
 				SoccerStartKick();
 			}
-			if (GUI.Button(new Rect(0f, 300f, 150f, 20f), "Soccer Sprint"))
+			if (PadPointer.Button(new Rect(0f, 300f, 150f, 20f), "Soccer Sprint"))
 			{
 				SoccerSprint();
 			}
-			if (GUI.Button(new Rect(0f, 325f, 150f, 20f), "Soccer Run"))
+			if (PadPointer.Button(new Rect(0f, 325f, 150f, 20f), "Soccer Run"))
 			{
 				SoccerRun();
 			}
-			if (GUI.Button(new Rect(0f, 350f, 150f, 20f), "Soccer Pass Heavy"))
+			if (PadPointer.Button(new Rect(0f, 350f, 150f, 20f), "Soccer Pass Heavy"))
 			{
 				SoccerPassHeavy();
 			}
-			if (GUI.Button(new Rect(0f, 375f, 150f, 20f), "Soccer Pass Light"))
+			if (PadPointer.Button(new Rect(0f, 375f, 150f, 20f), "Soccer Pass Light"))
 			{
 				SoccerPassLight();
 			}
@@ -1439,43 +1439,43 @@ public class GUIScript : MonoBehaviour
 		else if (giant)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 275f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Giant 2 Hand Slam Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Giant 2 Hand Slam Idle"))
 			{
 				Giant2HandSlamIdle();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Giant 2 Hand Slam Swing"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Giant 2 Hand Slam Swing"))
 			{
 				Giant2HandSlamSwing();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Giant 3 Hit Combo"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Giant 3 Hit Combo"))
 			{
 				Giant3HitCombo();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Giant 3 Hit Combo 2"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Giant 3 Hit Combo 2"))
 			{
 				Giant3HitCombo2();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "GiantGrabIdle"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "GiantGrabIdle"))
 			{
 				GiantGrabIdle();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "GiantGrabIdle2"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "GiantGrabIdle2"))
 			{
 				GiantGrabIdle2();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "Giant Grab Throw"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "Giant Grab Throw"))
 			{
 				GiantGrabThrow();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 150f, 20f), "Giant Grab Throw 2"))
+			if (PadPointer.Button(new Rect(0f, 175f, 150f, 20f), "Giant Grab Throw 2"))
 			{
 				GiantGrabThrow2();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 150f, 20f), "Giant Eat"))
+			if (PadPointer.Button(new Rect(0f, 200f, 150f, 20f), "Giant Eat"))
 			{
 				GiantEat();
 			}
-			if (GUI.Button(new Rect(0f, 225f, 150f, 20f), "Giant 2 Hand Grab/Throw"))
+			if (PadPointer.Button(new Rect(0f, 225f, 150f, 20f), "Giant 2 Hand Grab/Throw"))
 			{
 				Giant2HandGrab();
 			}
@@ -1484,19 +1484,19 @@ public class GUIScript : MonoBehaviour
 		else if (zombie)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 125f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "Zombie Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "Zombie Idle"))
 			{
 				Zombie();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "Zombie Idle 2"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "Zombie Idle 2"))
 			{
 				ZombieIdle2();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "Zombie Walk"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "Zombie Walk"))
 			{
 				ZombieWalk();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "Zombie Crawl"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "Zombie Crawl"))
 			{
 				ZombieCrawl();
 			}
@@ -1505,39 +1505,39 @@ public class GUIScript : MonoBehaviour
 		else if (iceHockey)
 		{
 			scrollPosition = GUI.BeginScrollView(new Rect(150f, 10f, 180f, 285f), scrollPosition, new Rect(0f, 0f, 150f, 250f));
-			if (GUI.Button(new Rect(0f, 0f, 150f, 20f), "IceHockey Idle"))
+			if (PadPointer.Button(new Rect(0f, 0f, 150f, 20f), "IceHockey Idle"))
 			{
 				IceHockeyIdle();
 			}
-			if (GUI.Button(new Rect(0f, 25f, 150f, 20f), "IceHockey Deke Middle"))
+			if (PadPointer.Button(new Rect(0f, 25f, 150f, 20f), "IceHockey Deke Middle"))
 			{
 				IceHockeyDekeMiddle();
 			}
-			if (GUI.Button(new Rect(0f, 50f, 150f, 20f), "IceHockey Goalie Ready"))
+			if (PadPointer.Button(new Rect(0f, 50f, 150f, 20f), "IceHockey Goalie Ready"))
 			{
 				IceHockeyGoalieReady();
 			}
-			if (GUI.Button(new Rect(0f, 75f, 150f, 20f), "IceHockey Pass Left"))
+			if (PadPointer.Button(new Rect(0f, 75f, 150f, 20f), "IceHockey Pass Left"))
 			{
 				IceHockeyPassLeft();
 			}
-			if (GUI.Button(new Rect(0f, 100f, 150f, 20f), "IceHockey Pass Right"))
+			if (PadPointer.Button(new Rect(0f, 100f, 150f, 20f), "IceHockey Pass Right"))
 			{
 				IceHockeyPassRight();
 			}
-			if (GUI.Button(new Rect(0f, 125f, 150f, 20f), "IceHockey Shot Left"))
+			if (PadPointer.Button(new Rect(0f, 125f, 150f, 20f), "IceHockey Shot Left"))
 			{
 				IceHockeyShotLeft();
 			}
-			if (GUI.Button(new Rect(0f, 150f, 150f, 20f), "IceHockey Shot Right"))
+			if (PadPointer.Button(new Rect(0f, 150f, 150f, 20f), "IceHockey Shot Right"))
 			{
 				IceHockeyShotRight();
 			}
-			if (GUI.Button(new Rect(0f, 175f, 150f, 20f), "IceHockey Goalie Save 2"))
+			if (PadPointer.Button(new Rect(0f, 175f, 150f, 20f), "IceHockey Goalie Save 2"))
 			{
 				IceHockeyGoalieSave1();
 			}
-			if (GUI.Button(new Rect(0f, 200f, 150f, 20f), "IceHockey Goalie Save 2"))
+			if (PadPointer.Button(new Rect(0f, 200f, 150f, 20f), "IceHockey Goalie Save 2"))
 			{
 				IceHockeyGoalieSave2();
 			}

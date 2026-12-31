@@ -55,22 +55,22 @@ public class SelectLanguage : MonoBehaviour
 
 	private void LanguageWindow(int windowID)
 	{
-		if (GUI.Button(new Rect(10f, 40f, 380f, 80f), "English"))
+		if (PadPointer.Button(new Rect(10f, 40f, 380f, 80f), "English"))
 		{
 			PlayerPrefs.SetInt("Language", 0);
 			StartCoroutine(Selected());
 		}
-		if (GUI.Button(new Rect(10f, 120f, 380f, 80f), "Español (BETA)"))
+		if (PadPointer.Button(new Rect(10f, 120f, 380f, 80f), "Español (BETA)"))
 		{
 			PlayerPrefs.SetInt("Language", 1);
 			StartCoroutine(Selected());
 		}
-		if (GUI.Button(new Rect(10f, 200f, 380f, 80f), "Français (BETA)"))
+		if (PadPointer.Button(new Rect(10f, 200f, 380f, 80f), "Français (BETA)"))
 		{
 			PlayerPrefs.SetInt("Language", 3);
 			StartCoroutine(Selected());
 		}
-		if (doge == 2 && GUI.Button(new Rect(10f, 280f, 380f, 80f), "Dogé"))
+		if (doge == 2 && PadPointer.Button(new Rect(10f, 280f, 380f, 80f), "Dogé"))
 		{
 			PlayerPrefs.SetInt("Language", 2);
 			StartCoroutine(Selected());

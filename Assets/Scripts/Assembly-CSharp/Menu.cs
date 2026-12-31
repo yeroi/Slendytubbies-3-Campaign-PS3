@@ -131,57 +131,57 @@ public class Menu : MonoBehaviour
 	private void SettingsWindow(int windowID)
 	{
 		GUI.Label(new Rect(50f, 50f, 150f, 30f), resolution[languageID]);
-		if (GUI.Button(new Rect(10f, 80f, 150f, 30f), "640x480"))
+		if (PadPointer.Button(new Rect(10f, 80f, 150f, 30f), "640x480"))
 		{
 			Screen.SetResolution(640, 480, isfullscreen);
 		}
-		if (GUI.Button(new Rect(10f, 110f, 150f, 30f), "800x600"))
+		if (PadPointer.Button(new Rect(10f, 110f, 150f, 30f), "800x600"))
 		{
 			Screen.SetResolution(800, 600, isfullscreen);
 		}
-		if (GUI.Button(new Rect(10f, 140f, 150f, 30f), "1024x768"))
+		if (PadPointer.Button(new Rect(10f, 140f, 150f, 30f), "1024x768"))
 		{
 			Screen.SetResolution(1024, 768, isfullscreen);
 		}
-		if (GUI.Button(new Rect(10f, 170f, 150f, 30f), "1280x720"))
+		if (PadPointer.Button(new Rect(10f, 170f, 150f, 30f), "1280x720"))
 		{
 			Screen.SetResolution(1280, 720, isfullscreen);
 		}
-		if (GUI.Button(new Rect(10f, 200f, 150f, 30f), "1360x768"))
+		if (PadPointer.Button(new Rect(10f, 200f, 150f, 30f), "1360x768"))
 		{
 			Screen.SetResolution(1360, 768, isfullscreen);
 		}
-		if (GUI.Button(new Rect(10f, 230f, 150f, 30f), "Default"))
+		if (PadPointer.Button(new Rect(10f, 230f, 150f, 30f), "Default"))
 		{
 			Screen.SetResolution(Screen.width, Screen.height, isfullscreen);
 		}
-		if (GUI.Button(new Rect(380f, 280f, 150f, 30f), fullscreen[languageID]))
+		if (PadPointer.Button(new Rect(380f, 280f, 150f, 30f), fullscreen[languageID]))
 		{
 			isfullscreen = !isfullscreen;
 			Screen.fullScreen = isfullscreen;
 		}
 		GUI.Label(new Rect(420f, 50f, 150f, 30f), quality[languageID]);
-		if (GUI.Button(new Rect(380f, 80f, 150f, 30f), fastest[languageID]))
+		if (PadPointer.Button(new Rect(380f, 80f, 150f, 30f), fastest[languageID]))
 		{
 			QualitySettings.SetQualityLevel(0);
 		}
-		if (GUI.Button(new Rect(380f, 110f, 150f, 30f), fast[languageID]))
+		if (PadPointer.Button(new Rect(380f, 110f, 150f, 30f), fast[languageID]))
 		{
 			QualitySettings.SetQualityLevel(1);
 		}
-		if (GUI.Button(new Rect(380f, 140f, 150f, 30f), medium[languageID]))
+		if (PadPointer.Button(new Rect(380f, 140f, 150f, 30f), medium[languageID]))
 		{
 			QualitySettings.SetQualityLevel(2);
 		}
-		if (GUI.Button(new Rect(380f, 170f, 150f, 30f), high[languageID]))
+		if (PadPointer.Button(new Rect(380f, 170f, 150f, 30f), high[languageID]))
 		{
 			QualitySettings.SetQualityLevel(3);
 		}
-		if (GUI.Button(new Rect(380f, 200f, 150f, 30f), highest[languageID]))
+		if (PadPointer.Button(new Rect(380f, 200f, 150f, 30f), highest[languageID]))
 		{
 			QualitySettings.SetQualityLevel(4);
 		}
-		if (GUI.Button(new Rect(380f, 330f, 150f, 40f), continuetext[languageID]))
+		if (PadPointer.Button(new Rect(380f, 330f, 150f, 40f), continuetext[languageID]))
 		{
 			settings = false;
 			showMenu = true;
@@ -191,7 +191,7 @@ public class Menu : MonoBehaviour
 	private void DisclaimerWindow(int windowID)
 	{
 		GUI.Label(new Rect(10f, 50f, 520f, 300f), disclaimertext[languageID]);
-		if (GUI.Button(new Rect(380f, 330f, 150f, 40f), continuetext[languageID]))
+		if (PadPointer.Button(new Rect(380f, 330f, 150f, 40f), continuetext[languageID]))
 		{
 			disclaimer = false;
 			showMenu = true;
@@ -201,7 +201,7 @@ public class Menu : MonoBehaviour
 	private void CreditsWindow(int windowID)
 	{
 		GUI.Label(new Rect(10f, 50f, 520f, 300f), thecreditstext[languageID]);
-		if (GUI.Button(new Rect(380f, 330f, 150f, 40f), continuetext[languageID]))
+		if (PadPointer.Button(new Rect(380f, 330f, 150f, 40f), continuetext[languageID]))
 		{
 			credits = false;
 			showMenu = true;
@@ -211,7 +211,7 @@ public class Menu : MonoBehaviour
 	private void NotAvailableWindow(int windowID)
 	{
 		GUI.Label(new Rect(10f, 50f, 520f, 100f), notavailabletext[languageID]);
-		if (GUI.Button(new Rect(380f, 150f, 150f, 40f), continuetext[languageID]))
+		if (PadPointer.Button(new Rect(380f, 150f, 150f, 40f), continuetext[languageID]))
 		{
 			notavailable = false;
 			showMenu = true;
@@ -220,31 +220,31 @@ public class Menu : MonoBehaviour
 
 	private void MainWindow(int windowID)
 	{
-		if (GUI.Button(new Rect(10f, 40f, 230f, 40f), campaigntext[languageID]))
+		if (PadPointer.Button(new Rect(10f, 40f, 230f, 40f), campaigntext[languageID]))
 		{
 			StartCoroutine(NewGame());
 		}
-		if (GUI.Button(new Rect(10f, 90f, 230f, 40f), "<color=grey>" + customtext[languageID] + "</color>"))
+		if (PadPointer.Button(new Rect(10f, 90f, 230f, 40f), "<color=grey>" + customtext[languageID] + "</color>"))
 		{
 			showMenu = false;
 			notavailable = true;
 		}
-		if (GUI.Button(new Rect(10f, 140f, 230f, 40f), "<color=grey>" + characterctext[languageID] + "</color>"))
+		if (PadPointer.Button(new Rect(10f, 140f, 230f, 40f), "<color=grey>" + characterctext[languageID] + "</color>"))
 		{
 			showMenu = false;
 			notavailable = true;
 		}
-		if (GUI.Button(new Rect(10f, 200f, 230f, 40f), settingstext[languageID]))
+		if (PadPointer.Button(new Rect(10f, 200f, 230f, 40f), settingstext[languageID]))
 		{
 			showMenu = false;
 			settings = true;
 		}
-		if (GUI.Button(new Rect(10f, 250f, 230f, 40f), creditstext[languageID]))
+		if (PadPointer.Button(new Rect(10f, 250f, 230f, 40f), creditstext[languageID]))
 		{
 			showMenu = false;
 			credits = true;
 		}
-		if (GUI.Button(new Rect(10f, 300f, 230f, 40f), quittext[languageID]))
+		if (PadPointer.Button(new Rect(10f, 300f, 230f, 40f), quittext[languageID]))
 		{
 			Application.Quit();
 		}

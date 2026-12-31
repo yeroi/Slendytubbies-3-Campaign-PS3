@@ -111,7 +111,7 @@ public class ParticleTester : MonoBehaviour
 			for (int k = 0; k < array3.Length; k++)
 			{
 				GameObject gameObject = (GameObject)array3[k];
-				if (GUILayout.Button(gameObject.name))
+				if (PadPointer.LayoutButton(gameObject.name))
 				{
 					GameObject obj = (GameObject)Object.Instantiate(gameObject, Vector3.zero, Quaternion.identity);
 					Object.Destroy(obj, 10f);

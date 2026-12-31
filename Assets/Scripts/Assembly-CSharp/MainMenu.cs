@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -150,7 +150,7 @@ public class MainMenu : MonoBehaviour
 		int num = Screen.height / 15;
 		for (int i = 0; i < languages.Count; i++)
 		{
-			if ((langConfirm && i==langIndex)||GUI.Button(new Rect(0f, Screen.height - num * languages.Count + i * num - num, Screen.width, num), "<size=" + (float)num / 1.5f + ">" + (i==langIndex?">  ":"") + languages[i].name + "</size>"))
+			if ((langConfirm && i==langIndex)||PadPointer.Button(new Rect(0f, Screen.height - num * languages.Count + i * num - num, Screen.width, num), "<size=" + (float)num / 1.5f + ">" + (i==langIndex?">  ":"") + languages[i].name + "</size>"))
 			{
 				showLanguageOptions = false;
 				PlayerPrefs.SetInt("Language", i);

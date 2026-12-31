@@ -29,12 +29,12 @@ public class AnimationControlDemo : MonoBehaviour
 		blendDuration = GUILayout.HorizontalSlider(blendDuration, 0f, 1f);
 		mecanimControl.defaultTransitionDuration = blendDuration;
 		GUILayout.Space(10f);
-		if (GUILayout.Button("Mirror " + mirror))
+		if (PadPointer.LayoutButton("Mirror " + mirror))
 		{
 			mirror = !mirror;
 			mecanimControl.SetMirror(mirror);
 		}
-		if (GUILayout.Button("Debug " + mecanimControl.debugMode))
+		if (PadPointer.LayoutButton("Debug " + mecanimControl.debugMode))
 		{
 			mecanimControl.debugMode = !mecanimControl.debugMode;
 		}
@@ -42,7 +42,7 @@ public class AnimationControlDemo : MonoBehaviour
 		AnimationData[] animations = mecanimControl.animations;
 		foreach (AnimationData animationData in animations)
 		{
-			if (GUILayout.Button(animationData.clipName))
+			if (PadPointer.LayoutButton(animationData.clipName))
 			{
 				mecanimControl.Play(animationData, mirror);
 			}

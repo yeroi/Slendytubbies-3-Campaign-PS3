@@ -42,11 +42,11 @@ public class EffectDemo : MonoBehaviour
 	{
 		if (Application.isPlaying)
 		{
-			if (GUI.Button(new Rect(0f, 25f, 80f, 50f), "Prev"))
+			if (PadPointer.Button(new Rect(0f, 25f, 80f, 50f), "Prev"))
 			{
 				GenPrevEffect();
 			}
-			if (GUI.Button(new Rect(90f, 25f, 80f, 50f), "Next"))
+			if (PadPointer.Button(new Rect(90f, 25f, 80f, 50f), "Next"))
 			{
 				GenNextEffect();
 			}
