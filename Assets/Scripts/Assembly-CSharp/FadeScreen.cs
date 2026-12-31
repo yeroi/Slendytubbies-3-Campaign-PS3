@@ -65,7 +65,7 @@ public class FadeScreen : MonoBehaviour
 		}
 		else
 		{
-			GetComponent<DemoTexture>().color = new Color(GetComponent<DemoTexture>().color.r, GetComponent<DemoTexture>().color.g, GetComponent<DemoTexture>().color.b, fadetime / 255f);
+			GetComponent<GUITexture>().color = new Color(GetComponent<GUITexture>().color.r, GetComponent<GUITexture>().color.g, GetComponent<GUITexture>().color.b, fadetime / 255f);
 		}
 		if (isFlash && !fadein)
 		{
@@ -88,7 +88,7 @@ public class FadeScreen : MonoBehaviour
             var image=GetComponent<Image>();
             if(image){var c=image.color;c.a=0;image.color=c;}
         }else{
-            var texture=GetComponent<DemoTexture>();
+            var texture=GetComponent<GUITexture>();
             if(texture){var c=texture.color;c.a=0;texture.color=c;}
         }
     }
@@ -101,7 +101,7 @@ public class FadeScreen : MonoBehaviour
 		}
 		else
 		{
-			GetComponent<DemoTexture>().color = new Color(GetComponent<DemoTexture>().color.r, GetComponent<DemoTexture>().color.g, GetComponent<DemoTexture>().color.b, 0f);
+			GetComponent<GUITexture>().color = new Color(GetComponent<GUITexture>().color.r, GetComponent<GUITexture>().color.g, GetComponent<GUITexture>().color.b, 0f);
 		}
 		fadetime = 0f;
 		fadeout = false;
@@ -116,7 +116,7 @@ public class FadeScreen : MonoBehaviour
 		}
 		else
 		{
-			GetComponent<DemoTexture>().color = new Color(GetComponent<DemoTexture>().color.r, GetComponent<DemoTexture>().color.g, GetComponent<DemoTexture>().color.b, maxFade / 255f);
+			GetComponent<GUITexture>().color = new Color(GetComponent<GUITexture>().color.r, GetComponent<GUITexture>().color.g, GetComponent<GUITexture>().color.b, maxFade / 255f);
 		}
 		fadetime = maxFade;
 		fadeout = true;
