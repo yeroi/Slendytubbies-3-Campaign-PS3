@@ -33,7 +33,8 @@ public class MainMenu : MonoBehaviour
 
 	public Transform antiCheat;
 
-	private bool firstTime;\r\n    private bool transitioning;
+	private bool firstTime;
+    private bool transitioning;
 
 	private bool fadeMusic;
 
